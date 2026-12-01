@@ -1,49 +1,47 @@
 {
- "scannedAt": "2026-12-01T02:08:43.287Z",
+ "scannedAt": "2026-12-01T19:20:38.009Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
-   "failed": 1,
-   "items": 78,
-   "why": [
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 138,
+   "why": []
   },
   "policy": {
    "queries": 5,
    "failed": 0,
-   "items": 276,
+   "items": 268,
    "why": []
   },
   "tax": {
    "queries": 4,
    "failed": 0,
-   "items": 121,
+   "items": 154,
    "why": []
   },
   "market": {
    "queries": 5,
    "failed": 0,
-   "items": 224,
+   "items": 228,
    "why": []
   },
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 61,
+   "items": 80,
    "why": []
   },
   "local": {
    "queries": 3,
    "failed": 0,
-   "items": 196,
+   "items": 175,
    "why": []
   },
   "dispute": {
    "queries": 2,
    "failed": 0,
-   "items": 48,
+   "items": 57,
    "why": []
   },
   "ptt": {
@@ -56,7 +54,7 @@
   "kw": {
    "queries": 5,
    "failed": 0,
-   "items": 108,
+   "items": 124,
    "why": []
   }
  },
@@ -71,15 +69,15 @@
   "mof": {
    "src": "財政部",
    "ok": true,
-   "items": 1176,
+   "items": 1177,
    "matched": 132,
    "why": null
   },
   "dot": {
    "src": "財政部賦稅署",
    "ok": true,
-   "items": 98,
-   "matched": 22,
+   "items": 101,
+   "matched": 23,
    "why": null
   },
   "moi-news": {
@@ -104,10 +102,10 @@
    "why": null
   }
  },
- "ms": 15380,
- "added": 150,
- "merged": 15,
+ "ms": 15121,
+ "added": 196,
+ "merged": 26,
  "resolved": 120,
  "resolveFailed": 0,
- "total": 10902
+ "total": 11098
 }
