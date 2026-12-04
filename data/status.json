@@ -1,47 +1,47 @@
 {
- "scannedAt": "2026-12-04T09:42:46.862Z",
+ "scannedAt": "2026-12-04T19:05:51.945Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
    "failed": 0,
-   "items": 101,
+   "items": 83,
    "why": []
   },
   "policy": {
    "queries": 5,
    "failed": 0,
-   "items": 201,
+   "items": 250,
    "why": []
   },
   "tax": {
    "queries": 4,
    "failed": 0,
-   "items": 134,
+   "items": 143,
    "why": []
   },
   "market": {
    "queries": 5,
    "failed": 0,
-   "items": 324,
+   "items": 292,
    "why": []
   },
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 89,
+   "items": 69,
    "why": []
   },
   "local": {
    "queries": 3,
    "failed": 0,
-   "items": 236,
+   "items": 169,
    "why": []
   },
   "dispute": {
    "queries": 2,
    "failed": 0,
-   "items": 51,
+   "items": 69,
    "why": []
   },
   "ptt": {
@@ -54,7 +54,7 @@
   "kw": {
    "queries": 5,
    "failed": 0,
-   "items": 123,
+   "items": 86,
    "why": []
   }
  },
@@ -69,8 +69,8 @@
   "mof": {
    "src": "財政部",
    "ok": true,
-   "items": 1178,
-   "matched": 132,
+   "items": 1176,
+   "matched": 131,
    "why": null
   },
   "dot": {
@@ -102,10 +102,10 @@
    "why": null
   }
  },
- "ms": 12293,
- "added": 218,
- "merged": 25,
+ "ms": 14695,
+ "added": 73,
+ "merged": 23,
  "resolved": 120,
  "resolveFailed": 0,
- "total": 11713
+ "total": 11786
 }
