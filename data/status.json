@@ -1,5 +1,5 @@
 {
- "scannedAt": "2026-12-07T15:25:25.213Z",
+ "scannedAt": "2026-12-08T05:03:34.338Z",
  "mode": "scan",
  "cats": {
   "rate": {
@@ -11,37 +11,37 @@
   "policy": {
    "queries": 5,
    "failed": 0,
-   "items": 287,
+   "items": 291,
    "why": []
   },
   "tax": {
    "queries": 4,
    "failed": 0,
-   "items": 163,
+   "items": 169,
    "why": []
   },
   "market": {
    "queries": 5,
    "failed": 0,
-   "items": 305,
+   "items": 292,
    "why": []
   },
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 89,
+   "items": 90,
    "why": []
   },
   "local": {
    "queries": 3,
    "failed": 0,
-   "items": 238,
+   "items": 211,
    "why": []
   },
   "dispute": {
    "queries": 2,
    "failed": 0,
-   "items": 67,
+   "items": 69,
    "why": []
   },
   "ptt": {
@@ -54,7 +54,7 @@
   "kw": {
    "queries": 5,
    "failed": 0,
-   "items": 157,
+   "items": 156,
    "why": []
   }
  },
@@ -69,8 +69,8 @@
   "mof": {
    "src": "財政部",
    "ok": true,
-   "items": 1174,
-   "matched": 131,
+   "items": 1171,
+   "matched": 129,
    "why": null
   },
   "dot": {
@@ -90,8 +90,8 @@
   "moi-draft": {
    "src": "內政部（草案預告）",
    "ok": true,
-   "items": 9,
-   "matched": 5,
+   "items": 6,
+   "matched": 3,
    "why": null
   },
   "moi-rule": {
@@ -102,10 +102,10 @@
    "why": null
   }
  },
- "ms": 14980,
- "added": 180,
- "merged": 16,
- "resolved": 111,
+ "ms": 11203,
+ "added": 130,
+ "merged": 13,
+ "resolved": 103,
  "resolveFailed": 0,
- "total": 12408
+ "total": 12538
 }
