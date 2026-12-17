@@ -1,5 +1,5 @@
 {
- "scannedAt": "2026-12-17T13:08:55.901Z",
+ "scannedAt": "2026-12-17T19:01:42.203Z",
  "days": 10,
  "keywords": [
   "塭仔圳",
@@ -52,6 +52,187 @@
  ],
  "items": [
   {
+   "t": "【即時新聞】美國30年期房貸利率降至7.15%創5週新低，高利率仍持續壓抑房地產市場",
+   "u": "https://cmnews.com.tw/article/newsyoudeservetoknow-3f991523-fa43-11f1-bb6c-9ef2c547d027",
+   "src": "CMoney投資網誌",
+   "at": 1797530216000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1nmdi2z"
+  },
+  {
+   "t": "「央行升息潮」突發變數：英國央行維持4%基準利率不變，投票數據5：4，此前升息機率高達近八成",
+   "u": "https://news.cnyes.com/news/id/6697457",
+   "src": "鉅亨網",
+   "at": 1797527109000,
+   "cats": [
+    "rate"
+   ],
+   "id": "5gkx36"
+  },
+  {
+   "t": "央行鬆綁助房市回穩！仲量聯行：2027年交易動能可望回升- 房市",
+   "u": "https://www.ctee.com.tw/news/20261217702540-430601",
+   "src": "工商時報",
+   "at": 1797519960000,
+   "cats": [
+    "market"
+   ],
+   "id": "1nyr11h"
+  },
+  {
+   "t": "利率緊信用鬆雙軌上路！美聯準會升息1碼台灣升息半碼並大幅鬆綁房市限貸",
+   "u": "https://news.nextapple.com/property/20261217/320265F2CA4ACA0F49D761DACA6F29E4",
+   "src": "壹蘋新聞網",
+   "at": 1797519600000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1ik79di"
+  },
+  {
+   "t": "英國轉移260億美元碳捕集資金 改投入社會住宅",
+   "u": "https://finance.ftvnews.com.tw/news/detail/2026C17W0745",
+   "src": "民視財經網",
+   "at": 1797518928000,
+   "cats": [
+    "policy"
+   ],
+   "id": "1at4bi4"
+  },
+  {
+   "t": "台積電不威了？房市買氣急凍 南二都「移轉」跌破3千棟",
+   "u": "https://www.setn.com/News.aspx?NewsID=1078075&fbclid=IwAR06B3o9rZagua5ehog4OntGCVGQManSZ0wxqK0pFK3JKFHq3Oo6hUKqph8",
+   "src": "三立新聞",
+   "at": 1797518633000,
+   "cats": [
+    "market"
+   ],
+   "id": "1s3uw9n"
+  },
+  {
+   "t": "討論牆 | 0050規模等於全年房市交易量！謝金河：錢都流向股市了",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBya3d6YmNDdzNwSGpIU1Z3TDF5V1JqLVZta1FtajExRWNBdE41MEVPaHJtRFpaQU9FT05LajFUYWdMbUNGMk91MzdsSDBtZzlQN01tX3dnUW9RamVZSHZEZzhLN2g?oc=5",
+   "src": "LINE TODAY",
+   "at": 1797516353000,
+   "cats": [
+    "market"
+   ],
+   "id": "w1bh8b"
+  },
+  {
+   "t": "央行升息半碼 第2戶房貸取消7成上限",
+   "u": "https://n.yam.com/Article/20261217435931",
+   "src": "蕃新聞",
+   "at": 1797516000000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1rvs3uf"
+  },
+  {
+   "t": "歐洲央行今年第三度升息！利率升至2.75% 明年通膨預測大幅上修至3.1%",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MX3o1cjJLNUVHbFhSbmh4LUxGdTV2QjJVTkFRaU43UFdweWhRQkFNMVdQV0M0MEhsQUIyN05sWHFfSm5iMUZGUHhOSlhwYnM?oc=5",
+   "src": "鉅亨網",
+   "at": 1797515403000,
+   "cats": [
+    "rate"
+   ],
+   "id": "4l70hn"
+  },
+  {
+   "t": "重陽橋配合環狀線施工調整車道 駕駛人：往三重下橋車流交織危險",
+   "u": "https://news.ltn.com.tw/news/life/breakingnews/5676284",
+   "src": "自由時報",
+   "at": 1797515315000,
+   "cats": [
+    "kw"
+   ],
+   "kw": "北環段",
+   "id": "6zvqvx"
+  },
+  {
+   "t": "南投縣116年公告土地現值評定通過 適度反映市場不動產價格變動",
+   "u": "https://news.pchome.com.tw/living/newstaiwandigi/20261217/index-79751520762903279009.html",
+   "src": "PChome Online 新聞",
+   "at": 1797515207000,
+   "cats": [
+    "policy"
+   ],
+   "id": "g5yci8"
+  },
+  {
+   "t": "民眾負擔再加重！央行升息半碼 房貸地板價將拉高至「這數字」",
+   "u": "https://www.ctee.com.tw/news/20261217702475-430601",
+   "src": "工商時報",
+   "at": 1797514860000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1yh113g"
+  },
+  {
+   "t": "央行送房市大禮包！台中高價宅門檻升至5,000萬",
+   "u": "https://www.ctee.com.tw/news/20261217702480-430602",
+   "src": "工商時報",
+   "at": 1797514860000,
+   "cats": [
+    "market"
+   ],
+   "id": "1x4oljc"
+  },
+  {
+   "t": "終結「連10凍」台央行升息半碼至2.125%",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwN1REeWdVaUNwU0x0SkZ6cXA2dDBiN0FfTHVXVDV6TDBwd3VMT0ZMamp0bGZtZF93V0VQMHU0NFdTLUlfQldoMmoza2w5Y1F2bVczdWRVSmZhd28yb1luMTV30gFnQVVfeXFMT2w3WWdwTk5GcXlxaWdvV3BQMXRrZHo1VHNNWTdFNHFCTjBRcVV1b1d4S2dHckYzYzJQVkNaLUU2cWRmLXZMZkd2MHg5WlZjb21PRGNVWVhsQXZMREtMSmVKRzdVVHlSUQ?oc=5",
+   "src": "大紀元",
+   "at": 1797514200000,
+   "cats": [
+    "rate"
+   ],
+   "id": "170um1t"
+  },
+  {
+   "t": "澳元：跌勢超過利率預期所能解釋的程度——BBH",
+   "u": "https://www.fxstreet.hk/news/ao-yuan-die-fu-chao-chu-li-lu-yu-qi-suo-neng-jie-shi-de-cheng-du-bbh-202612171327",
+   "src": "FXStreet",
+   "at": 1797514030000,
+   "cats": [
+    "rate"
+   ],
+   "id": "9o874b"
+  },
+  {
+   "t": "終結利率連10凍！央行預防性升息半碼 楊金龍駁斥誤判通膨",
+   "u": "https://tw.news.yahoo.com/%E7%B5%82%E7%B5%90%E5%88%A9%E7%8E%87%E9%80%A310%E5%87%8D-%E5%A4%AE%E8%A1%8C%E9%A0%90%E9%98%B2%E6%80%A7%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E6%A5%8A%E9%87%91%E9%BE%8D%E9%A7%81%E6%96%A5%E8%AA%A4%E5%88%A4%E9%80%9A%E8%86%A8-132212715.html",
+   "src": "Yahoo新聞",
+   "at": 1797513732000,
+   "cats": [
+    "rate"
+   ],
+   "id": "h9zjwh"
+  },
+  {
+   "t": "央行升息半碼 重貼現率2.125%創18年新高 千萬房貸每月多付約653元怎麼算",
+   "u": "https://www.contentplatform.info/articles/625152/taiwan-central-bank-rate-hike-mortgage-deposit-explainer/",
+   "src": "報新聞 Mega News",
+   "at": 1797513465000,
+   "cats": [
+    "rate"
+   ],
+   "id": "2szk2i"
+  },
+  {
+   "t": "母贈與房地半年內離世 兒賣房遭追稅212萬「1理由」撤銷確定",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xalpJRWxWT2VRUU9LRXgyWUlmd2w3c25LMG0zNWRzOTFIT1QwVUgxMkdKc3ZHRFpfaEZDOEJUX3FJWC1Lc1ZfZzFRdU1VWDBlbmZXaDlJczFON1oteE1vbjFWSXdOSWdp0gFuQVVfeXFMTkNmZXhhdHh2UG4tSTJmVXFiMVF2eW10NkVhMDlObWpOMTkyeVNPQ2RPT2xFUkVHdm5QdUN4UFRoWElyRjFJMmpGU3Rtbzk2UThJOEFiRVU4NUN0VEx2QjhfNXA3NnU3UnFOYnNoYlE?oc=5",
+   "src": "自由時報",
+   "at": 1797512673000,
+   "cats": [
+    "dispute"
+   ],
+   "id": "1d0u7uk"
+  },
+  {
    "t": "新增房貸平均27年創新高 30年期比20年期多付約150萬利息",
    "u": "https://www.contentplatform.info/articles/619387/%E6%96%B0%E5%A2%9E%E6%88%BF%E8%B2%B8%E5%B9%B3%E5%9D%8727%E5%B9%B4%E5%89%B5%E6%96%B0%E9%AB%98%E3%80%8030%E5%B9%B4%E6%9C%9F%E6%AF%9420%E5%B9%B4%E6%9C%9F%E5%A4%9A%E4%BB%98%E7%B4%84150%E8%90%AC%E5%88%A9/",
    "src": "報新聞 Mega News",
@@ -77,13 +258,24 @@
    "src": "鉅亨網",
    "at": 1797512104000,
    "cats": [
-    "policy"
+    "policy",
+    "market"
    ],
    "id": "1mqiirt"
   },
   {
+   "t": "英國央行意外維持利率不變 保留明年2月升息空間",
+   "u": "https://money.udn.com/money/story/5599/9947077",
+   "src": "經濟日報",
+   "at": 1797512068000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1nfdrva"
+  },
+  {
    "t": "房市信用管制鬆綁華固建設董座：預售市場銷售率有望回升- 其他",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4T3BRNHBkNnJEVUM3YTNhUXpSRUxwQ051d2JJaXhIZEx3VUdjV2VydFowRlVONE9aTDFCOXZYUVV4LVl4N2s2SElWdE5veUpUNmQyXzhOSXdEbll3WXBDTWxnTUhlM2lYbkE?oc=5",
+   "u": "https://wantrich.chinatimes.com/news/20261217900414-420501",
    "src": "旺得富理財網",
    "at": 1797511967000,
    "cats": [
@@ -143,7 +335,7 @@
   },
   {
    "t": "都發局發表8年施政成果 社宅逾萬戶",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15Y1lQVUgxT211RGhrNElxeGpKWUVfalM0TFNrbW4yR0p0SkpDTjZodzdyZXJBQVBTcVNuQ1JHNUs3cU5kTjJHZHlUenVpd2tkS1E?oc=5",
+   "u": "https://www.cdns.com.tw/articles/1507117",
    "src": "中華新聞雲／中華日報",
    "at": 1797509635000,
    "cats": [
@@ -224,13 +416,14 @@
   },
   {
    "t": "〈央行理監事會〉楊金龍：不能用過往經驗直覺判斷台幣",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CTWVwZEJsY2RxSnU1bHNOcDc5VXdyVGljdlJvRHhYMmd1MjY3LVdFNlI4ZV96UHZDb1VoSkxWbnFlQ1FRbEhzOWpUaWJsQmM?oc=5",
+   "u": "https://news.cnyes.com/news/id/6697116",
    "src": "鉅亨網",
    "at": 1797507545000,
    "cats": [
     "rate"
    ],
-   "id": "gspxbg"
+   "id": "gspxbg",
+   "dup": 1
   },
   {
    "t": "央行升息半碼，千萬房貸月付差多少？30年期試算多653元，第二戶貸款成數鬆綁 | 魏鑫陽 | 財經",
@@ -266,6 +459,17 @@
    "id": "emg4xx"
   },
   {
+   "t": "無利可圖遭切割！板橋50坪華廈自救靠「全案管理」催生新北首件7樓改建案- 財經新聞",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdzZyQzVrUEtOUEsyQ2dGUmFYZDJsQlRiQkwtMEJhR2xadFZzOTZBdjZ1Y3lTQi11ZXd3WnJFbW1JTEJFSktuNjRQME8zbTZlSkMwbHMybk93Y3VrdnY5eFVJVUdkR0l6ckFpYWRYV1RSZFRtUzViZ0pwQ056Q2tyYUNzZ1ZiQ0I0aEE?oc=5",
+   "src": "PChome Online 新聞",
+   "at": 1797507171000,
+   "cats": [
+    "policy",
+    "build"
+   ],
+   "id": "ty77f"
+  },
+  {
    "t": "台灣「打房季」結束了？央行大手鬆綁信用管制 專家：重心逐步轉向救房市 | 張大任 | 新聞",
    "u": "https://www.storm.mg/article/11192010",
    "src": "風傳媒",
@@ -274,6 +478,16 @@
     "policy"
    ],
    "id": "1fc2uon"
+  },
+  {
+   "t": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題",
+   "u": "https://www.sinotrade.com.tw/richclub/hotstock/%E5%A4%AE%E8%A1%8C%E5%AE%A3%E5%B8%83%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E6%88%BF%E5%B8%82%E7%AE%A1%E5%88%B6%E9%AC%86%E7%B6%81-%E5%8D%87%E6%81%AF%E5%B0%8D%E6%96%BC%E5%8F%B0%E8%82%A1-%E9%87%91%E8%9E%8D%E8%82%A1%E5%BD%B1%E9%9F%BF%E4%B8%80%E6%AC%A1%E7%9C%8B-%E4%B8%80%E8%A1%A8%E5%9B%9E%E9%A1%A7%E5%8F%B0%E7%81%A3%E8%BF%9110%E5%B9%B4%E5%8D%87%E9%99%8D%E6%81%AF%E6%AD%B7%E5%8F%B2-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-65fd40c3d4e6459a84f81289",
+   "src": "永豐金證券",
+   "at": 1797506908000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1tfotm3"
   },
   {
    "t": "【Q4理事會3-1】央行房貸管制大鬆綁！楊金龍：「要打的是炒作」 房市再炒熱機率低 | 太報",
@@ -418,13 +632,23 @@
   },
   {
    "t": "天母商圈1840坪大變身！士林三玉公辦都更案公開草案 預估投資逾60億元",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94N3BfaXBkc19DSzBYcmZ4bzFfOGlDanJhTHJZOFViaGVQMEFiTzZ5UzJaX1c2VXF5Q3lEbmp3OGdfRTAtaXRwY1lUTzB4MGJvb1dtMGdMRU44UDExd3R2TzJSYVVKVTdMUVBV0gFwQVVfeXFMTkhQbDZhc1Z6Q1JlMFo3WlBNZ2JOckRPVkZzcWdzS20xb2U5VmJGMHVHSDR2YS1adUlSZEIxajhpYzBZRzdBSEtFcE9MYlBVdWJEN2h2NFRIbFhkZlBJQ2VvSGNQLWo3clg4U00tRnJhYQ?oc=5",
+   "u": "https://news.housefun.com.tw/news/article/966758492276.html",
    "src": "好房網News",
    "at": 1797504120000,
    "cats": [
     "policy"
    ],
    "id": "1pnal1w"
+  },
+  {
+   "t": "連10凍止步！央行升息半碼 刪除第2戶貸款成數上限 | EBC 東森新聞",
+   "u": "https://today.line.me/tw/v3/article/rmYgk0w",
+   "src": "LINE TODAY",
+   "at": 1797503942000,
+   "cats": [
+    "rate"
+   ],
+   "id": "hd633k"
   },
   {
    "t": "〈央行理監事會〉今明年台灣物價漲幅都將破通膨警戒線 不排除繼續升息",
@@ -434,7 +658,8 @@
    "cats": [
     "rate"
    ],
-   "id": "1tf133x"
+   "id": "1tf133x",
+   "dup": 1
   },
   {
    "t": "央行升息半碼、結束連十凍！同步刪除第2戶限貸，千萬房貸一年多付7700元",
@@ -488,7 +713,7 @@
   },
   {
    "t": "借不到房貸別怪銀行、升息不會衝擊台股！央行楊金龍13大QA一次看",
-   "u": "https://news.google.com/rss/articles/CBMisANBVV95cUxNeTVsVzVNN09xQVU1MTltYUQwanZEQ19GZjRZYVVIdnpKbjM0MVhMYkxQOVFYQzh0R0RXVlZ0Wnc4VHZzMENrTTdob2pSUmw1ekpFZjhOcE4xMkdJUm5JcVd6NkJtVnVPQWNyVDlQQnpQdzVaaTdsVnR6T3dtOVhfMTgzLS1jVGJzb1B1cHRBdno4czBGZ05tMC1MRzFBc1RPNzlGU3MzWEJqYndvMnFKNXh6LXNHZUZDaURUWkJSbHV5N2xyempvM05fMmw0M1A1Q2ZhVXRGU1FCSTR0YjdrRkdlTlpKNWoyLVk4Snh0R05zaFZnOTFPcFB4R2RsVHNfNk9sRG85am1yeGljNmZLTkxXakZKRkViNDVNUFJDcl9VcExPcFI2YkFEc2tHMmtaXzZZSFNyMldUZzlJZi1WZkZMQTY3SmNnU0Q2V0I2N0QySlpnVDlOV1F4OE5xbWhpQklrNlRNMFRfRWoxNHlzZE16SlB0YlpDYWt6QnVQMjhDekczd2EybGJCVlVmWDd0bVdHRE1JSXBidk1nNmFHV2IzNTFOd0Zwd2VrQTZDOUE?oc=5",
+   "u": "https://tw.stock.yahoo.com/news/%E5%80%9F%E4%B8%8D%E5%88%B0%E6%88%BF%E8%B2%B8%E5%88%A5%E6%80%AA%E9%8A%80%E8%A1%8C%E3%80%81%E5%8D%87%E6%81%AF%E4%B8%8D%E6%9C%83%E8%A1%9D%E6%93%8A%E5%8F%B0%E8%82%A1%EF%BC%81%E5%A4%AE%E8%A1%8C%E6%A5%8A%E9%87%91%E9%BE%8D13%E5%A4%A7qa%E4%B8%80%E6%AC%A1%E7%9C%8B-103203974.html",
    "src": "Yahoo股市",
    "at": 1797503098000,
    "cats": [
@@ -517,6 +742,16 @@
    "id": "518udg"
   },
   {
+   "t": "央行一手升息、一手放寬房貸 專家：遲來的居住正義",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wUUVsWW5qX3FycTJ4cGhxcEs0R2RBeTNjOW00eHNuN0p1VGIzN0RGSExEelZqZllBNTJlOEhwUGVzcUx0UDNub0hNQl8tZm_SAU5BVV95cUxQWU5YZ0RMWnRoSTFSaTRDQ2FmekRiOVhNWlB3eTNSMjNjaXJxZGNFMUd6ZVI4eGViZXdiUHBkamFvMk5ydUpza3Z1clFTRlE?oc=5",
+   "src": "ETtoday房產雲",
+   "at": 1797503040000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1lsdl6w"
+  },
+  {
    "t": "房市管制鬆綁！央行總裁稱見效 不宜硬梆梆",
    "u": "https://news.pchome.com.tw/finance/nownews/20261217/index-79750284114109207003.html",
    "src": "PChome Online 新聞",
@@ -535,6 +770,16 @@
     "rate"
    ],
    "id": "3fech0"
+  },
+  {
+   "t": "央行利率宣布「升息半碼」 房貸千萬1年多繳「這數字」",
+   "u": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87%E5%AE%A3%E5%B8%83-%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E6%88%BF%E8%B2%B8%E5%8D%83%E8%90%AC1%E5%B9%B4%E5%A4%9A%E7%B9%B3-%E9%80%99%E6%95%B8%E5%AD%97-101853210.html",
+   "src": "Yahoo股市",
+   "at": 1797502733000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1uvvi79"
   },
   {
    "t": "央行升息半碼、房貸信用管制三大鬆綁！房仲：千萬房貸月增653元換屋族迎利多| 財經焦點",
@@ -609,6 +854,16 @@
    "id": "zw2mup"
   },
   {
+   "t": "央行終結連10凍升息半碼！千萬房貸族超有感 約等於年少喝120杯手搖飲",
+   "u": "https://inews.setn.com/news/1957439",
+   "src": "三立新聞",
+   "at": 1797502134000,
+   "cats": [
+    "rate"
+   ],
+   "id": "3fmk3s"
+  },
+  {
    "t": "房貸族看過來！房仲試算升半碼後利息支出 評房市難掀燎原野火",
    "u": "https://www.knews.com.tw/news/9EEF0F0ACD3ED593B07E8BEC2779BF29",
    "src": "知新聞",
@@ -617,6 +872,16 @@
     "rate"
    ],
    "id": "195e0uh"
+  },
+  {
+   "t": "房貸族看過來！房仲試算升半碼後利息支出 評鬆綁管制難掀房市野火",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OSy16SjQzbk9rZHVZNy1qdDJ3dXZrVGh1SXpoM1ZwWGRFUzZtWnlwR0RGVFRXc2otX09xOFJGVThrSElHbC1ITFZqLXFkM3FqT01KLXNVUHYwdXdaRTJRVmdheXc5d0VzT19IWlNiOA?oc=5",
+   "src": "知新聞",
+   "at": 1797502080000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1mgdtpg"
   },
   {
    "t": "高雄住都中心首件公辦都更案 逍遙園北側基地招商",
@@ -680,7 +945,7 @@
   },
   {
    "t": "升息半碼、房市信用管制大鬆綁 房仲點名「這款住宅」受惠",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qRWRuaW5XZDlWMFNad3FvWUhlRkgyWGtZeDE3Zm5NV0pIUFo2NGFkX3BjQkJUSGNTaUJfSURKaVRsWVdBVmZiN0lRcnpQSU92YXZjci1SaWYyQlc0WmExVTBIa25wdlEwMlFZ0gFwQVVfeXFMTmwzS2pIYTIteFVCRDlCSjVfME5zUmxqa2tSNlBReVZqNjUyeHhndFoyN2JGbW01em1zY2g5OV9ta21CRkUwWmZOd3AwN2JnTFVhWXBuSW1iUXhPbDgzQndubm90ckpoaFM1Uk5HSjRBbQ?oc=5",
+   "u": "https://news.housefun.com.tw/news/article/187889492293.html",
    "src": "好房網News",
    "at": 1797501720000,
    "cats": [
@@ -721,6 +986,16 @@
    "id": "1oprvb4"
   },
   {
+   "t": "2027房市 璞園董座：雙北免驚 這些地區「比較煩惱」",
+   "u": "https://house.udn.com/house/story/123589/9946738",
+   "src": "udn房地產",
+   "at": 1797501543000,
+   "cats": [
+    "market"
+   ],
+   "id": "2h0xpl"
+  },
+  {
    "t": "央行大鬆綁房市！賴正鎰肯定「及時雨」房地產業可望安心過年| 房產新訊",
    "u": "https://house.udn.com/house/story/123589/9946737?form=udn_ch2_common3_cate",
    "src": "udn房地產",
@@ -739,6 +1014,16 @@
     "rate"
    ],
    "id": "1fmwxk9"
+  },
+  {
+   "t": "高雄住都中心首件公辦都更案逍遙園北側基地招商| 地方",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10VTVJNDBfWjdEMENyZk9NOE1wbkJHcDgxUHRMSVZTNmg0NlBqeHNTcUN1SmZUNzJ3U3V1M19oNmdvRy15N1c3V1NEd0oySWZKYUZtMzlqNFQyMkxlOEVZ?oc=5",
+   "src": "中央社 CNA",
+   "at": 1797501480000,
+   "cats": [
+    "policy"
+   ],
+   "id": "yweobr"
   },
   {
    "t": "新北住都中心獲永續報告書銀級 社宅照顧與公辦都更納入評估",
@@ -782,7 +1067,7 @@
   },
   {
    "t": "【銀行先出手！央行未升息 首購房貸有人拿到3.8％】 利息變貴了！ （#01J）",
-   "u": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOTmVoWFFuWWdNbzNPOEg0VUJNWjc4NXhHUG9ySko0cmNrSUdWc2o2cDZLa1dOaHE2Z3dISm1UOEk4SmhfbkREXzYyR2h6ZGpIeDRwdDFfV0xFMXVLWWlfa0ZQd21HSmhjTnQtckZwVHU5TjRxUzZqckE1SmpfTnlzbXRrM29fOFc3eWVobl9EdmV1OFlSc2J1NHdPWURqWmVJeEpOWFV4SkdLWmphSUs0RnVlMVFHdHJXX1AxdTBuSXZnVmYzb05rSU9ScDNVemd4Y0JsR1FzQ29XNDVHSXlZX041R1gybTcyZ0hYTlA2RUFIUHRVN2V4S2pZYWVFb19pV0k3Wm4zSk9XYkFBOGpvS1V1WUxEMWNnc0l6RllLbEpoaUhkT0dUcngzR3VxX0hycmo4SzZsU0JsVDNBbWVaTjZ5Z25GbTluRnVvQ3hNV3Z5VDR1TkFhcjhxVk9NdmpfWHo2V0g5d3p1cklPQzJncFhvMzF4Y29PeFJWdXZTZ1NiYU1YdjRJ?oc=5",
+   "u": "https://www.facebook.com/ETtoday/posts/%E9%8A%80%E8%A1%8C%E5%85%88%E5%87%BA%E6%89%8B%E5%A4%AE%E8%A1%8C%E6%9C%AA%E5%8D%87%E6%81%AF-%E9%A6%96%E8%B3%BC%E6%88%BF%E8%B2%B8%E6%9C%89%E4%BA%BA%E6%8B%BF%E5%88%B038-%E5%88%A9%E6%81%AF%E8%AE%8A%E8%B2%B4%E4%BA%86-01j/1675530894605989/",
    "src": "Facebook",
    "at": 1797500880000,
    "cats": [
@@ -812,7 +1097,7 @@
   },
   {
    "t": "楊金龍駁9月誤判！認央行「預防性」升半碼 利率逐季看",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1UHFUcVJSVzczTWd0eWdTS2Z5blRyMDJiSVAtbXhsTElJLXpzamxlMWRmU0pxOWpuNHpVM2dnWnM0WHM0T1RBVTRNV2RaQnJqZHfSAVBBVV95cUxPSjZXeFEwaHZncTI0bS01QkVpekFLekZ4eFN0TFlYV2hMSVZLb1ZUM1Etbk5ONEpGWjdLRS1ac3Bfd1dlMThGeXRVdTdyRzljdg?oc=5",
+   "u": "https://finance.ettoday.net/news/3290601",
    "src": "ETtoday財經雲",
    "at": 1797500640000,
    "cats": [
@@ -826,9 +1111,11 @@
    "src": "鉅亨網",
    "at": 1797500623000,
    "cats": [
-    "rate"
+    "rate",
+    "market"
    ],
-   "id": "1frsfjr"
+   "id": "1frsfjr",
+   "dup": 1
   },
   {
    "t": "央行決議升息半碼、信用管制大鬆綁一次看 房市影響專家「這樣說」",
@@ -869,6 +1156,16 @@
     "rate"
    ],
    "id": "10e2zms"
+  },
+  {
+   "t": "央行升息半碼！一手升息、一手鬆綁 房貸族承壓、換屋族有福",
+   "u": "https://news.tvbs.com.tw/money/4066787",
+   "src": "TVBS新聞",
+   "at": 1797500460000,
+   "cats": [
+    "rate"
+   ],
+   "id": "saf1sj"
   },
   {
    "t": "央行利率終結連10凍！一手升息、一手鬆綁 房貸千萬1年多繳7716元",
@@ -929,6 +1226,16 @@
     "rate"
    ],
    "id": "10y9cp1"
+  },
+  {
+   "t": "央行升息半碼、第2戶房貸成數上限取消！千萬房貸族每月多繳多少？算給你看",
+   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QVUQzSUw4dVFOVEdGeFFwd096c3VqVUNRd3VWYVZ6UENiZkhzdGthNFVYTDcyeEdfcFFuU0hta1gyNmR6YUFINHVuTUZ6M25KTE8yMGI4VzhwN0phMHNMeldxNm4taXNZb1FqUFpDRFk1bGl1SzFlVDdNdw?oc=5",
+   "src": "財訊",
+   "at": 1797500159000,
+   "cats": [
+    "rate"
+   ],
+   "id": "5arfrc"
   },
   {
    "t": "央行宣布升息半碼利率連10凍終結 放寬第2、3戶房貸成數",
@@ -992,13 +1299,23 @@
   },
   {
    "t": "臺南市政府都市發展局八年施政成果發表 城鎮風貌獲核定13.05億元、社宅達1.2萬戶",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVFZT05CZElYS2lSLWtlRWVidVFYdWVKVGdYT0FLN1YxeGVBeGZGbHlfTWJmblJuWHQ0b1EyT21KUDlQTmd1QkpXeTNWT3hIbHp2SFgzTTZraUhLaUh1bWd5aWhjYmFadlVtbUFSeGRYSWlzV1JIMGRrVWpUU2pBeVBUc1pVYVBici1ZNA?oc=5",
+   "u": "https://news.pchome.com.tw/living/greatnews/20261217/index-79749964811830209009.html",
    "src": "PChome Online 新聞",
    "at": 1797499648000,
    "cats": [
     "policy"
    ],
    "id": "1q91qio"
+  },
+  {
+   "t": "臺南市政府都市發展局八年施政成果發表城鎮風貌獲核定13.05億元、社宅達1.2萬戶- 生活新聞",
+   "u": "https://news.pchome.com.tw/living/greatnews/20261217/index-79749964811830209009.html",
+   "src": "PChome Online 新聞",
+   "at": 1797499648000,
+   "cats": [
+    "policy"
+   ],
+   "id": "sll96q"
   },
   {
    "t": "央行鬆綁房市緊箍咒！楊金龍宣布取消第2戶限貸令 豪宅線全面提升1千萬",
@@ -1031,6 +1348,16 @@
    "id": "1rj4rn4"
   },
   {
+   "t": "央行送房市大禮！豪宅門檻睽違12年半調整 換屋族、資產族群迎利多",
+   "u": "https://udn.com/news/story/7239/9946644",
+   "src": "UDN",
+   "at": 1797499423000,
+   "cats": [
+    "market"
+   ],
+   "id": "ogiufe"
+  },
+  {
    "t": "高雄公辦都更邁大步！逍遙園北側基地首案招商 近8成鄰地地主表態參與 | 徐炳文 | 地方新聞",
    "u": "https://www.storm.mg/article/11191984",
    "src": "風傳媒",
@@ -1041,8 +1368,18 @@
    "id": "ze5un"
   },
   {
+   "t": "央行一手鬆綁、一手升息 專家：房市難掀燎原野火",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4UWhRNzJNRjZZelhpVmVscjZXNXhlN0xxbFh0dFo2WDVvcENFN0oyYTZ0eVozdTBXZldrX0xocmd3cnVLdVdCZzRDa2kzZnZpc3FHdUlHZHlFUdIBX0FVX3lxTE1zWmt6blRvVTBaRVhKTk45TURjcEVUTHRuLTBCdHBCZU1oaTBLelhZUDA2MUJtWEJ1aTdDVlo5V05aV2JyVG5WSUxnbmh2YzZUaXdNQmVtai0xb0RMR3c0?oc=5",
+   "src": "經濟日報",
+   "at": 1797499179000,
+   "cats": [
+    "rate"
+   ],
+   "id": "lc8wxu"
+  },
+  {
    "t": "鐵路地下化後道路改善 青年路、大同路141巷12月18日起分段封閉施工",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tT3dNYmVyUTBHcXlFWlhKQmp6RmwtUVZ1VVJ5MTl5eGJVbzN5LUgtMHpEMThjNHJDNUdtUE1MQl9KM2RVYkdhLTRaVmFPU3ZqOHc?oc=5",
+   "u": "https://n.yam.com/Article/20261217171077",
    "src": "蕃新聞",
    "at": 1797499138000,
    "cats": [
@@ -1060,6 +1397,17 @@
     "market"
    ],
    "id": "1wmai5c"
+  },
+  {
+   "t": "央行升息又鬆綁豪宅線 業界嘆：銀行不放款也是白搭",
+   "u": "https://www.fbs168.com/news/11477-luxury-threshold-raised-to-50-million-banks-restrict-loans",
+   "src": "富比士地產王",
+   "at": 1797499070000,
+   "cats": [
+    "rate",
+    "market"
+   ],
+   "id": "17synht"
   },
   {
    "t": "桃園116年公告土地現值上漲2.38％ 大園、蘆竹、觀音漲幅最高 桃園站前角地蟬聯21年地王",
@@ -1092,8 +1440,18 @@
    "id": "1ppe0rn"
   },
   {
+   "t": "央行升息半碼 千萬房貸每月多付643元！專家：難掀燎原野火",
+   "u": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E5%8D%83%E8%90%AC%E6%88%BF%E8%B2%B8%E6%AF%8F%E6%9C%88%E5%A4%9A%E4%BB%98643%E5%85%83%EF%BC%81%E5%B0%88%E5%AE%B6%EF%BC%9A%E9%9B%A3%E6%8E%80%E7%87%8E%E5%8E%9F%E9%87%8E%E7%81%AB-095702273.html",
+   "src": "Yahoo股市",
+   "at": 1797498709000,
+   "cats": [
+    "rate"
+   ],
+   "id": "16gv75x"
+  },
+  {
    "t": "央行升息半碼！青安3.0月付暴增近千元 最新銀行房貸利率一次看 | 地產居家 | 生活",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FNDBHRHlhV3J0cWtkNHlNa2F0aEhCVkg0Tndhd05jY3JNNlY5QWdlOG1IQW5BcDhUZGxOOENXaXh2UGpqYmFUN1VpNk8?oc=5",
+   "u": "https://www.nownews.com/news/6901657",
    "src": "NOWnews今日新聞",
    "at": 1797498668000,
    "cats": [
@@ -1133,7 +1491,7 @@
   },
   {
    "t": "央行理監事會》升息半碼、調整選擇性信用管制措施 楊金龍：我這次也不是Mr. Surprise",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GcFVndlcxWHZXcGJkNklpWHcxaXZKaFhRTlBISnZRVkk5Zl9ucTdSdDM1QTJ0S05sS1p3UktBNEpUQkRqNWlNaEhvWlRINHo1Q2g1RERidldRQXlIQklHRkxVdDVMS3pnbWVubG0xODFQcnQyaXotRnZoWQ?oc=5",
+   "u": "https://www.wealth.com.tw/articles/67b0a280-290e-441d-9402-4ae779caaa69",
    "src": "財訊",
    "at": 1797498496000,
    "cats": [
@@ -1154,7 +1512,7 @@
   },
   {
    "t": "央行大幅鬆綁房市管制！取消第2戶貸款成數上限、放寬高價住宅門檻",
-   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obk02c2xpdEdhbUt3RW5CRXI3emY1VDlrLUVMQkFURUhObVR0T3c1YURDSjZXNkxNQ0k4RlR3eGlHd1ItMjFPZjRybnVRbVN5OGc5OXBoSW0?oc=5",
+   "u": "https://stock.ltn.com.tw/article/rqknmkqgpwm2",
    "src": "自由時報",
    "at": 1797498446000,
    "cats": [
@@ -1208,6 +1566,16 @@
    "id": "17mchb6"
   },
   {
+   "t": "房貸利率3％亮警訊！璞園李忠恕看2027房市：雙北免驚、新竹以南壓力大 | 住展",
+   "u": "https://today.line.me/tw/v3/article/PGYnWv7",
+   "src": "LINE TODAY",
+   "at": 1797498007000,
+   "cats": [
+    "market"
+   ],
+   "id": "rh0gqm"
+  },
+  {
    "t": "22歲買9200萬房產做錯了什麼？",
    "u": "https://video.udn.com/news/1334427",
    "src": "聯合影音",
@@ -1239,8 +1607,18 @@
    "id": "z6pdfa"
   },
   {
+   "t": "央行升息半碼鬆綁房市信用管制措施- 財經新聞",
+   "u": "https://news.pchome.com.tw/finance/nownews/20261217/index-79749789806464207003.html",
+   "src": "PChome Online 新聞",
+   "at": 1797497898000,
+   "cats": [
+    "rate"
+   ],
+   "id": "13krm0"
+  },
+  {
    "t": "結束連10凍！央行決議升息半碼 重貼現率寫18年新高",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xUHE1LTZ0a0I0R0tRaXA0Q3hLQVJNSjJJUGpMcDBidzZzdzJzeFpWOHk1OEFfb01MR2RkQnlCa0RsNEFWMDY2UThlelJKY3JLNVZZbUpITDFsa1p4Y3Zr0gFkQVVfeXFMTl84cjd2SU8xazB1RzhIenFCOEpfenVBVzFQZEJvX2U5VXctb3d4RERRS2xfcUVQdEVkcnBUQkRUdWxXaGpvRUpOSWFpY0VkczZ2V3dRcWVqY3o4Tjk2bmg3Q2J5Rg?oc=5",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5675952",
    "src": "自由財經",
    "at": 1797497893000,
    "cats": [
@@ -1291,7 +1669,7 @@
   },
   {
    "t": "快訊／央行宣布升息半碼！刪除第2戶貸款成數、豪宅門檻也提高",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UnY2Zk8xMXRKZU5nbWhGbW5KZENuVXhYWjhQWFlYV1lyUmxaTm1oVWNqVHAySjJzUTJzdXp0cllDNW5wV2pqTlh6OExEUU0?oc=5",
+   "u": "https://news.tvbs.com.tw/money/4066723",
    "src": "TVBS新聞",
    "at": 1797497700000,
    "cats": [
@@ -1301,7 +1679,7 @@
   },
   {
    "t": "升息半碼有感！ 千萬房貸族年多繳7725元「每周少杯星巴克」",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMkt2RXNGSDc4aF9wYTRDb0VzdURzbW5CR3dIZFcydkNFT01yZEY3S3c3ZVFycTBveVNOMXhPRzZDdDZkTzg1Uzl1dnIzVDjSAU5BVV95cUxNbWh5VGFJQ3U2dDJjUjF5LVBQWDB4dkpfZXNEZExIdUI1Vk1KRjk4WUpZU3JOUS1LdWJVRnpnVUkzZllwMVpHcnVTQzBYakE?oc=5",
+   "u": "https://house.ettoday.net/news/3290510",
    "src": "ETtoday房產雲",
    "at": 1797497700000,
    "cats": [
@@ -1311,7 +1689,7 @@
   },
   {
    "t": "利率連10凍止步！央行睽違3年首升半碼 放寬第2、3戶房貸成數",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RWXp6cU5ibGxPUkNBV2FCV2luTGVEaFEwNEl0STlVQWZ3bUR5bS0xYngtdFZJTHBtM2FzRnJ2WFgyRG14dGV1R1kwWE52cE1TMWfSAVBBVV95cUxOQU9FUjE3X3g3Wl9pY3pheEplXzhINUtlZDVvZW9GNFU0bDltbWJzc2VMcjdyT2Z0QU5GVmJFNjVFaGFLT09WMURUYjJGbnhBTw?oc=5",
+   "u": "https://finance.ettoday.net/news/3290430",
    "src": "ETtoday財經雲",
    "at": 1797497640000,
    "cats": [
@@ -1331,7 +1709,7 @@
   },
   {
    "t": "睽違十季再次升息！央行第4季理監事會後記者會宣布升半碼",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxNHZDaVRSRXB5QWNaS3dQd3EyQ1N2cDQ2LUhQbFlWV1VYenRJTVJCV2xFZHFfeGwzR3ROa0tnNU5JRlEtWi1xRjJ2OFNsLUhD0gFWQVVfeXFMTm54M1ZlTWNUd0lhVWphV2E5VVhEQkcxQUpneWlPTVRyNFJoVWdUOWR1TzRuc1Rfdm9seW56aEx2Ym5FcWNUVERoajJKZlE4eEE3TjNyYVE?oc=5",
+   "u": "https://udn.com/news/story/7239/9946556",
    "src": "UDN",
    "at": 1797497590000,
    "cats": [
@@ -1341,7 +1719,7 @@
   },
   {
    "t": "睽違十季再次升息！央行第4季理監事會後記者會宣布升半碼| 房產新訊",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzk1MHBkd3V2LWZVQ3ZPcUJraVdCYzRaeGwzX1B6b2t1WURHLThIelRqWUZmRmxuSVV3bV9MYmxtdVdOYnBCMUlpMVBNcExvRUJTT0EwdWxaai1ZR3NTVENITDhoUFBlbEZjVEhWS3k5Umkza3Ffa0tHdnpVS0hMVXhiQQ?oc=5",
+   "u": "https://house.udn.com/house/story/123589/9946556?from=udn-indexnewnews_ch1025",
    "src": "udn房地產",
    "at": 1797497590000,
    "cats": [
@@ -1351,7 +1729,7 @@
   },
   {
    "t": "央行升息半碼！利率升至2008年11月來新高 理監事會重點一次看",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5id1hlUGhlWGxLTUxMRE5GaENUN25GSU5KX2FuZjMzM2ZMNUEwV2JVckx2Y21jOHlnZk1vWEh2VVdsUEZLX1NhR2hYVDV4eWFFTDFOTQ?oc=5",
+   "u": "https://www.pinview.com.tw/News/65736.html",
    "src": "品觀點",
    "at": 1797497482000,
    "cats": [
@@ -1361,7 +1739,7 @@
   },
   {
    "t": "國內金融：央行理監事會決議自明(18)日起升息半碼",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdE9DR3hDY0dfbEctNWpEN2FIRTJ1eUZxUlFpVVo1SEdzTkthM1VOMzgzRWlCUkdzVC1Cd0g5b3BBWURENXNLVzNtMDNZUEpIUFcwOG15RzhuaDRJVlptaTNDaHBKRHgzVGVSb2ZUWHRBVTQybVBjdFVXUU11LWdYcG9Gc2ZvTmNT?oc=5",
+   "u": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2459897002&PU=0031",
    "src": "富聯網",
    "at": 1797497460000,
    "cats": [
@@ -1378,7 +1756,8 @@
     "rate",
     "market"
    ],
-   "id": "nvi6kq"
+   "id": "nvi6kq",
+   "dup": 1
   },
   {
    "t": "115年12月17日央行理監事會後記者會參考資料",
@@ -1404,7 +1783,7 @@
   },
   {
    "t": "英國首相Andy Burnham推十年計畫 改革水務交通與社宅",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxRmh0TTdaQ3U2MEJ2dnkzaUxQWG1YZ19oZzFzR3NyZVprVUtvOXpxUnFhYVVKSHZxZ3phNm4tOUlSZXNvQTA3eU1jOVVnbzRHSnd4NHkxUVJ1cDNwa3FVbQ?oc=5",
+   "u": "https://www.ftvnews.com.tw/news/detail/2026C17W0512",
    "src": "民視新聞網",
    "at": 1797496702000,
    "cats": [
@@ -1414,7 +1793,7 @@
   },
   {
    "t": "新店榮工廠最大都更案拆除！華固推500億大案 逾1400戶住宅推案時間曝光",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wU1FhanppOVV4THYyVGc3LWFVeVNXT19YcmxSMVRXNURoSjN0REZrb0ZnY09qbng1WXdCT19uT2tfZGhMUXplU2ZwM2pLNnFEUU5lYXNCZVdPVF9adjhaeg?oc=5",
+   "u": "https://urbanrenewal.wealth.com.tw/news-detail/2619",
    "src": "都更全都通",
    "at": 1797496575000,
    "cats": [
@@ -1436,7 +1815,7 @@
   },
   {
    "t": "新店榮工廠都更單元2啟動拆除 3,230坪第二運動中心將進駐",
-   "u": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNV09RMl9ZZUtMd1JCZF85SnZGM0RxNUFuU0hvRDVieHpKeV9TcWJJSjFrc1BaNFNEMzZpZG5UZjBJMGVuNHFoUjBaalhlRU1HOVNLWlNFWmMzcEtFS2QxdDFnd1MxMHJtYjBXWVdWU3J4RUQ3T3pybVJsNVRTZWNGcFFjZUF4SGhUNVppSGhRb09YWU15aDV2cWJuWm9WU0xGOHZNYWc1bEhpdEtVZ3NsLUdqSUNXLXVvODEyenkyTjVzbVF2NzhZZFJhUVpTaDV2Q3hvdy1KdGVZWFQ4S194UEpSVW92ZGFRNng4Sl9tZ1hQWjlOU2xla0JXZElqTVlNb05nVURqVjVuVkRTSEhwSTd6cW1aSUNQNkZSWjFKUG41XzdBYjlTUXFZeXgtNmVYbnJ1NHFMZEFDQjhrcDFzQlRuRHJ3bUtaYVpTWGo0bmZFOEM3VldsUng5MVlBUUtXWlo5dTAtWU5mSDVwcU15RQ?oc=5",
+   "u": "https://tw.news.yahoo.com/%E6%96%B0%E5%BA%97%E6%A6%AE%E5%B7%A5%E5%BB%A0%E9%83%BD%E6%9B%B4%E5%96%AE%E5%85%832%E5%95%9F%E5%8B%95%E6%8B%86%E9%99%A4-3-230%E5%9D%AA%E7%AC%AC%E4%BA%8C%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E5%B0%87%E9%80%B2%E9%A7%90-082527814.html",
    "src": "Yahoo新聞",
    "at": 1797495927000,
    "cats": [
@@ -1445,8 +1824,18 @@
    "id": "1032ba"
   },
   {
+   "t": "新店榮工單元2都更案拆除祈福 侯友宜出席 (圖)",
+   "u": "https://tw.news.yahoo.com/%E6%96%B0%E5%BA%97%E6%A6%AE%E5%B7%A5%E5%96%AE%E5%85%832%E9%83%BD%E6%9B%B4%E6%A1%88%E6%8B%86%E9%99%A4%E7%A5%88%E7%A6%8F-%E4%BE%AF%E5%8F%8B%E5%AE%9C%E5%87%BA%E5%B8%AD-%E5%9C%96-082439310.html",
+   "src": "Yahoo新聞",
+   "at": 1797495879000,
+   "cats": [
+    "policy"
+   ],
+   "id": "1wgxyal"
+  },
+  {
    "t": "突破傳統合建「原容認定」死局！住保會推危老都更第三條路全案管理",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByRHBGaF9jX3FPbERWWjhKaFZZbm9sdG9oNlNxb1JBZlk1WTJlckRJa1pLUkZEV3MxYWpaR0QwSXIzSmIyVy1BQ3BNTDJmLVEzN3dza2VrUzYwc3ktRVl4cUZKYkxiY0lR?oc=5",
+   "u": "https://finance.technews.tw/2026/12/17/deemed-acceptable/",
    "src": "TechNews 科技新報",
    "at": 1797495437000,
    "cats": [
@@ -1457,7 +1846,7 @@
   },
   {
    "t": "〈台幣〉量縮貶值2.2分收33.12元 等待央行利率決策",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfTnZpS3JKZEZ6TjZLX3VwaGRXd0w4V3pEbXhXLVlFZEYxUENjODBDUl9KdmNtcFdqalBTdG55dWpYUFdrVFYzRlh2TDc1ZVk?oc=5",
+   "u": "https://news.cnyes.com/news/id/6696743",
    "src": "鉅亨網",
    "at": 1797495371000,
    "cats": [
@@ -1467,7 +1856,7 @@
   },
   {
    "t": "低價買老破房賭都更翻身？專家曝國土署數據：2180件僅3分之1完工",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zNjJpdmlxbkQwMlZwZ2ZyOF9RNXVGOU5xQzAwcjBOejNSQzRVbE96bjVMb0NVand5S0NTbHBNZWo3TFJZWU4zSk1vREZ6WVJ3a3dRNl9JVHc2M2tBVkM3MWgzRzF3VHdoQTBkUjZBYlBYSnpfOUFPZWpOVdIBYkFVX3lxTE50Mks4N1RFWDJaWlZ4Tk1COVFabGhWaW1PM3ZINU9jTTlIang2LWs2TE5TdjNKc3B6YkpseUFZRk9PbnBDMmxrWE53U2kzOGI0Um9YeHhSTEJhOWhQLWdfdnl3?oc=5",
+   "u": "https://house.udn.com/house/story/123589/9946288?from=udn_ch1025_editor",
    "src": "udn房地產",
    "at": 1797495361000,
    "cats": [
@@ -1477,7 +1866,7 @@
   },
   {
    "t": "2027全球央行利率決議時間表，各大央行還會繼續降息嗎？",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fUlF5VjhmNDM1R2N1YUZOZVFBTlRmQ2Z3cU9ZS3FDaHUteUE1NUVkbkZsdzJQdHdhSTVzdUxNT0JpVnhsNGZlVUlzdlJsWjhZd3hMSw?oc=5",
+   "u": "https://www.ebc.com/zh/jinrong/323117.html",
    "src": "EBC Financial Group",
    "at": 1797495300000,
    "cats": [
@@ -1487,13 +1876,23 @@
   },
   {
    "t": "毛孩家庭買房別只看規約！房仲揭3大挑屋眉角 玄關、通風都重要",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zeThjSjZGd2R1QXh2RlhBZHpQNms0RDdjZEl2dHE3UWt3OE8xMzB1MHJYMkh0Vm92amRPWC1aVWNWQ29PTF9nTnpMZnRVV0NENk5oSA?oc=5",
+   "u": "https://www.myhousing.com.tw/p/p07/321028/",
    "src": "住展雜誌",
    "at": 1797494618000,
    "cats": [
     "dispute"
    ],
    "id": "15kpkt3"
+  },
+  {
+   "t": "華固董座：房市最壞階段已過，升息先衝擊成屋- 新聞",
+   "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c5e784a6-8c67-43ac-bf26-86bbeecd0e05",
+   "src": "MoneyDJ",
+   "at": 1797494220000,
+   "cats": [
+    "market"
+   ],
+   "id": "1n7ufrs"
   },
   {
    "t": "央行升息半碼、取消第2戶房貸成數上限 千萬房貸月付約多644元",
@@ -1507,7 +1906,7 @@
   },
   {
    "t": "廚房排水NG習慣恐害整棟漏水！專家曝熱水油脂4大地雷",
-   "u": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNZjRmVVFtVFNLZ2lkWGdIQ1FkdThuUE5NOXRFM2N1MS1CZkd5NGxqb2ZhaUpOVEM5b2hsTU1PV0hqM3JVcHBZWUZYNjd6RUpUT3ZLZkhUNlBDc3I4bjc2Z2xkdkxWc1Q1NVp3YWJzS0g2N2NwWkFmblBBbTdZSGgxVDhxUFJSRUlqcWMwZEpiejU0b0xudnJsZFM5b1NvWFBUTGVRZlNNcVZXdkxUZEFhd2MxTFdfSkRKYThYcm81Q3owRU5WOWtHWk9YT2h3WGJoZi1wNXVwV1BEVlNxZ2FHU3lpUXA3QW9qRDF6dUdLa3NFZWN6RVFjdlpZMk1FTmpYSnMtNTByUTdxSkxDd0tZV2ZEc2t4cXJmVk02S0FRN0RiOWh5c1RKWmhaMzM2TnlTREQ0MFRHSjlBMTBHMVZ6LWc5U0dnUEJFVHMzRHZsM0xzdVFoMTc2Y1c1S0J1cWFs?oc=5",
+   "u": "https://tw.news.yahoo.com/%E5%BB%9A%E6%88%BF%E6%8E%92%E6%B0%B4ng%E7%BF%92%E6%85%A3%E6%81%90%E5%AE%B3%E6%95%B4%E6%A3%9F%E6%BC%8F%E6%B0%B4-%E5%B0%88%E5%AE%B6%E6%9B%9D%E7%86%B1%E6%B0%B4%E6%B2%B9%E8%84%824%E5%A4%A7%E5%9C%B0%E9%9B%B7-074213787.html",
    "src": "Yahoo新聞",
    "at": 1797493824000,
    "cats": [
@@ -1516,8 +1915,19 @@
    "id": "1e7bibg"
   },
   {
+   "t": "被繼承人死亡後始經法院判決確定為其所有的土地，應自判決確定之次日起6個月內補申報遺產稅",
+   "u": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=ae9679c38d4346c3b39a298178fd9463",
+   "src": "財政部",
+   "at": 1797493500000,
+   "cats": [
+    "tax"
+   ],
+   "off": 1,
+   "id": "1tvgzu0"
+  },
+  {
    "t": "加速老舊建築都更 北市都委會通過修訂案再放寬「防災行型都更」適用條件",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZdVpXRTFaUHdQOTRMSjZjVlFUZzE2TVhlVFNMcjVaLXEwTHJRWE8wWjNZcGJRMVJ5QXdrbmJaNHpXblczaVB3VEM0T3RRTzFwMFBsb0tVVXd2NVNnTWZXQ2x4bFdha2pQakpudXNn?oc=5",
+   "u": "https://www.chinatimes.com/realtimenews/20261217003731-260407",
    "src": "中時新聞網",
    "at": 1797492951000,
    "cats": [
@@ -1527,7 +1937,7 @@
   },
   {
    "t": "科技廠擴產太狂！日月光買廠花707億 超車全台建商購地總額",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzQVR0VFJwNlQyN2lrdEpqcDZhdy01UGlyb3lGTEZ3RC1HYnUxQ0FXR3RQZWJVN2FKS3I1X2hCYXZnSE0yUjRhY1E0Ni0?oc=5",
+   "u": "https://house.ebc.net.tw/flash/12564",
    "src": "EBC地產王",
    "at": 1797492600000,
    "cats": [
@@ -1537,7 +1947,7 @@
   },
   {
    "t": "買老屋便宜一大截卻慘了！住數十年遭法院判「拆屋還地」：全因簽約少這項",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sX3Y4SzNqUzV6RmJSZmVIU0JUaHVPM3N0WnhhdkpfSkU5ZTJndm1fbkRpb055QzJicjJFNk5fbEN1UG9mbTBaOWZtc3ZzMTZWN25nZm52STZFa2Qt0gFiQVVfeXFMTzNmMHhYRGRsRzV0NDc4R1g0eE92ejh0ZHd0bURNX2ZxUnRDTWZFelBsY09wMHlZdVFrNjA5UnQ5bUxHc2hCemJoU2RLY21oZ3JFQjFSQjdmMDhXQVVMazd1RHc?oc=5",
+   "u": "https://house.udn.com/house/story/123589/9946065",
    "src": "udn房地產",
    "at": 1797492576000,
    "cats": [
@@ -1547,7 +1957,7 @@
   },
   {
    "t": "央行沒升息照漲！房貸利率已升逾2.5碼 銀行醞釀再出手",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jSThva0hHTThxY2xmOUstOGpNaDdFd0hNMUhBVFM1Z0ZIN0p1eXF1d1B3TklOMG9MeGw0cnpUdmpiQmtrRUh3bmEtS0dXTGs?oc=5",
+   "u": "https://tech.tvbs.com.tw/money/4066689",
    "src": "TVBS",
    "at": 1797492300000,
    "cats": [
@@ -1568,7 +1978,7 @@
   },
   {
    "t": "房貸升息走在央行前？專家曝「首購早衝2.73％」：部分銀行醞釀再調高！",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MN2lfdU0tVVM5VHlBc2pXbm4zQ0pCYmZlUWZYbEcwMlFtSGItWXJKZ1UtYkdoTDFsQ2ZEdndqNEliZGp4aURqZHJDUzRnd9IBX0FVX3lxTE85bzFxV3Uzel94UWM5RWtJdWhJRGdWS2NBc2FPRFl6Z24xdjNRZWdBbUZWWTVzRE1GaUxlTEc2ZW40VmVtMDRCV0h1TFFxbVM2MFZMbW9HMGE5MWlNaUFJ?oc=5",
+   "u": "https://fuhouse.setn.com/news/1957322",
    "src": "富房網",
    "at": 1797491884000,
    "cats": [
@@ -1579,7 +1989,7 @@
   },
   {
    "t": "房貸升息在央行前？專家曝部分銀行將調高",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NSTZXcHdlVGRGdndJeENhQ09hSUJOSDFXcjZuU2hTRDdIU3d6V0VnRUg2OVBqV3hOUlY0c2NGX3hCQnFWM1BpOE9lWXRLZzFSdVpuWU9mbVhuRFgx?oc=5",
+   "u": "https://www.mirrormedia.mg/external/setn_1957322",
    "src": "鏡週刊Mirror Media",
    "at": 1797491460000,
    "cats": [
@@ -1589,7 +1999,7 @@
   },
   {
    "t": "年底房貸排隊撥款恐成常態！ 一線代銷曝買家還有「這隱憂」",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43SHplWVdNeUlEUlBMSmUxejh0TDhYLWx6NzRoa0VpdHE0MHhWcUZIQXJXWURxUnlPc1lhWG1QS3lzUUZCTTlRVi1WZTdQeG9k?oc=5",
+   "u": "https://estate.ltn.com.tw/article/29694",
    "src": "自由時報",
    "at": 1797491075000,
    "cats": [
@@ -1599,7 +2009,7 @@
   },
   {
    "t": "新青安降低買房門檻、交屋卻成難關！房仲揭預售屋解約3大風險",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MNURYZTdnUWxTVER3dVZmNVo0ekc4eFV2aDE0bzBudGFYTUtfc19BdVJsanZSWkRYdjhTRzkzOEhVR3NmeHNQOEpDQWh6T050ZUtWQg?oc=5",
+   "u": "https://www.myhousing.com.tw/n/n01/320951/",
    "src": "住展雜誌",
    "at": 1797490412000,
    "cats": [
@@ -1611,7 +2021,7 @@
   },
   {
    "t": "水岸生活圈成形！新店榮工廠都更單元2拆除啟動 2032年完工",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sUnBuTVYyLURoZG9MNDVXdUhJNU1VQmFnSWVMSHBTUXpaNUtKUnVEOVBzZlpzZ0xzYTM3ZDdPRkJkTENhOWxGREtEWHV0ZnRUeUZnQVBOMVdVV19OMDFZ0gFkQVVfeXFMTUFmLWZHdGxoOFFCSllYblZQSzc1ekZlbk94QnMxTUxpSHlTLXRWR2xjQkNsazVuNC1NV3did2xwd2ZVSXhTTHU5NXdLM0JWeDNOUnVyajN6UHE5VXlWOEQ2T2ZiMA?oc=5",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5675635",
    "src": "自由財經",
    "at": 1797489120000,
    "cats": [
@@ -1622,7 +2032,7 @@
   },
   {
    "t": "房市交易情報／新北聚焦AI科技廊帶與都更！永慶房屋帶你看區域房市淡水、汐止產業聚落受關注這4區都更具潛力",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fUU9sa1BHQkNWZWZTX19jSEFqSC1QUXZYNjFOc1dOM2tpUzFzSzRNYklPMUFuUWllaW5iWU8zUHpNbk40MkkzbVcyNUI2Tm9DRVFjbEJ5bzBzVEU?oc=5",
+   "u": "https://www.mirrormedia.mg/story/20261217mkt001",
    "src": "鏡週刊Mirror Media",
    "at": 1797489000000,
    "cats": [
@@ -1633,7 +2043,7 @@
   },
   {
    "t": "臺北市115年9月房市交易量減少12.78% 住宅價格指數下降1.14%",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZmxGeHdMdThaQUZ4T0ZNS1BSZFZrWlRNa0JiampsTld6dTJwcmRENlNzR3FmM1B0cWIwX3ZFbzhNbnBLSGxHTzBITnRmNlRVdWc?oc=5",
+   "u": "https://n.yam.com/Article/20261217820441",
    "src": "蕃新聞",
    "at": 1797488882000,
    "cats": [
@@ -1643,7 +2053,7 @@
   },
   {
    "t": "下跌有望？雙北房市黑暗期 2區持續攻頂",
-   "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95cnNzc1ZKRlNfR2xZeEVTaEY0T3ZWLWstdHpFWGhSRU5faDRUa29YUl9Xblo5czRHemg2YjdJV1VyQnJTMGh1Wg?oc=5",
+   "u": "https://news.houseprice.tw/13249/",
    "src": "5168實價登錄比價王",
    "at": 1797488100000,
    "cats": [
@@ -1664,7 +2074,7 @@
   },
   {
    "t": "房市買氣冷、房價不降反升！雙北6區新案刷新紀錄- 上市櫃",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTTk3bHRSUkZ6RktyQTRpNm00alhmNzRnbE1pLTN6YTVuR3F4aTNwUUtiZ3BNWXZ0VWhxekE3ejU2OWpsWjBMSFlISDNrbmtWZGttUkZXVG5CY3pnTGlDSTBqUFRPbnlQalE?oc=5",
+   "u": "https://wantrich.chinatimes.com/news/20261217900195-420101",
    "src": "旺得富理財網",
    "at": 1797487611000,
    "cats": [
@@ -1714,7 +2124,7 @@
   },
   {
    "t": "陳其邁6年24案吸投資2800億！千億都更重壓左營高鐵成房市未來搖滾區",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamFYTHRvZzR5MlNZY3dHdUJwQUlzRHR5MGR4aFJlTjJ0OVJKM0VhczJwV0VqdEh3Y2JxUi1zWkN6UWpSOXJIRTI1YlNPX3BXeTRnZzhPU2FRZ1dLYklZQUlhZUpyVEtMTkpydlluWXMwRzgtamxoQUtGOUNWYmNTUnB2dw?oc=5",
+   "u": "https://news.nextapple.com/property/20261217/A7435267E6A6002067D2F931E7BAC71F",
    "src": "壹蘋新聞網",
    "at": 1797486600000,
    "cats": [
@@ -1724,7 +2134,7 @@
   },
   {
    "t": "37年來最快升息節奏 日本央行擬維持「3個月升息一次」步調",
-   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RTlgzMTFjNDFNRHpKSENLUjhya3J4dl9DLXhjcFdEbVNrY0trSWRjUW9aM3FQbnhuZDJnY2k2UEpKak9GM0FaMWp3aktyOVE?oc=5",
+   "u": "https://news.cnyes.com/news/id/6696560",
    "src": "鉅亨網",
    "at": 1797486003000,
    "cats": [
@@ -1936,6 +2346,16 @@
    "id": "7qken2"
   },
   {
+   "t": "明年利率壓力減輕 白銀反彈幅度或超越黃金 | MoneyDJ理財網",
+   "u": "https://today.line.me/tw/v3/article/ZajP3ej",
+   "src": "LINE TODAY",
+   "at": 1797479394000,
+   "cats": [
+    "rate"
+   ],
+   "id": "6e7046"
+  },
+  {
    "t": "買房成本恐再增！首購房貸利率2.73%、第二戶逼近3% 部分銀行釀續漲",
    "u": "https://www.right-media.news/archives/251369",
    "src": "睿傳媒 Rightmedia",
@@ -1970,13 +2390,23 @@
   },
   {
    "t": "非美籍也躲不掉？美股與美國房產的遺產稅風險",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1JVOTVUM2t3ZUU1Wmp2RUVtcW1OVldiSGRuWmZnRldKTE5fX1g0M2FNVGd3eWxaOU81c0lPSnVMWkozSl9CV0h0VEZPM29oZUxsSENJTlNqQ0pjVXV6VmFfUS1LQ1dfWUw0V290VmIwRWtXeW9rS1dDdGpmUGJJUE14Uk8?oc=5",
+   "u": "https://news.pchome.com.tw/living/cna/20261217/index-17974784932604718009.html",
    "src": "PChome Online 新聞",
    "at": 1797478493000,
    "cats": [
     "tax"
    ],
    "id": "v0jnou"
+  },
+  {
+   "t": "非美籍也躲不掉？美股與美國房產的遺產稅風險- 生活新聞",
+   "u": "https://news.pchome.com.tw/living/cna/20261217/index-17974784932604718009.html",
+   "src": "PChome Online 新聞",
+   "at": 1797478493000,
+   "cats": [
+    "tax"
+   ],
+   "id": "wcd14y"
   },
   {
    "t": "央行今開理監事會！升息半碼機率增 房貸族影響一次看",
@@ -1991,7 +2421,7 @@
   },
   {
    "t": "房市低迷難撼房價雙北6區新推案單價逆勢攻頂- 新聞",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU182X0tGeUl3NENFS29jbXVqeTdPYmJmR09JMExQOFhoYi1zaW45Y3RrTEVwNkNSd1pPWjVxQ3p6eENLVTBmc1pzYjNrYk5QMzBJX0toR0JLczdvNGZPd04xS2FXU0VzZVBhTFhnNGlvR2JvZ0FyVndPbWJUUl9rbWF2czkzaUtyOHc5Wm90MWFtZw?oc=5",
+   "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=340cc03d-3e48-4a39-a686-6df69b4d732b",
    "src": "MoneyDJ",
    "at": 1797477600000,
    "cats": [
@@ -2011,7 +2441,7 @@
   },
   {
    "t": "台南捷運藍線先期工程今啟動！仁德新案站穩4字頭、虎尾寮均價衝5字頭",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRk5uUVJZdms4T2JfTU42VV9ReWhoYXRWUjJSWUxIUzU1MlFEUnJ1YWpxdGlzS1N4YVJxZC1OZ3JqeHFfVi10bjd2YmFkanp1dzNFdDROUjdDSHBoNjE0YzFVRVhFeFBPRkVOQ3o4UDNtU1RFc3p1MEJ2ZXBYVDRRSGgteUFTZFRiSlo5YWJ6Z3JKZXpUQ3NRakFR?oc=5",
+   "u": "https://www.fbs168.com/news/11474-tainan-blue-line-construction-starts-boosting-local-property",
    "src": "富比士地產王",
    "at": 1797477150000,
    "cats": [
@@ -2021,7 +2451,7 @@
   },
   {
    "t": "預售屋買氣回溫？10月揭露量創19個月新高 北部3都年增雙位數 | 住展",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFEtUjBnaVplTl9BTWE3SUNmMWZXSWwzZWxPYzZhalNLck1mcVlqTmVvNVJaMmJTRWNzMk5zSWFHT1V2WExFNnFyZFpmTVZfYy1VR2lzZlNTdlg5SEVqVTl4aEd5SGp5WDkzWnIzY2ozQTU5MHBFSUpRN05FYk5aMXBuQQ?oc=5",
+   "u": "https://today.line.me/tw/v3/article/MLGZWPD?referral=TOPIC-taiwanrichmantop10",
    "src": "LINE TODAY",
    "at": 1797477007000,
    "cats": [
@@ -2041,10 +2471,11 @@
   },
   {
    "t": "永慶房屋調查：房貸利率較信用管制前升逾2.5碼",
-   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtbHlmWkg1d05Ecl9PWDRaejc3OEI0Nm1sMWhHQXRSUGZfT1p2RS1FRUxUUkNlcGxCdFZPTVpGeF9aSUpZQ3pnZzBSZGlPSlo1VVNLR21zRE93X1NGYlpVRmJoS29TTzVWYVNoRExR?oc=5",
+   "u": "https://www.chinatimes.com/realtimenews/20261217002287-260410",
    "src": "中時新聞網",
    "at": 1797476823000,
    "cats": [
+    "rate",
     "policy"
    ],
    "id": "170co02"
@@ -2061,7 +2492,7 @@
   },
   {
    "t": "央行升息半碼，利率連10凍告終！為何部分新青安房貸族，半年內月繳恐多1,300元？",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEEzU2pkb2NhaGRiY3FEUzMyQktpWEVCeFdTSHZTV3JDR1Q3S2FtTlZSMGIzbVRCdXdKQk5TNFo3M2cyWi1jRVB5YTEwTlc2SzZtR0t6eU1NZHZMalFSN21xUF9memJnRHE1U3lMYjB2UUdhMVVQTE5qMEF3Nzc2TDBTVXg2S0ZJY0lHMkc5bGVYUUFlc3V2Z3E0aw?oc=5",
+   "u": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612",
    "src": "數位時代",
    "at": 1797476440000,
    "cats": [
@@ -2175,7 +2606,7 @@
   },
   {
    "t": "升息風暴逼近！56%消費者會降低購屋意願",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ubzJ5MHZ1d0lpT2ZvdFU4bnhsb1U1cVctbnJlRmNlZ2NXZGx6T25wREsycnJjdmdyLU13LTRMWU9iVmpjTl8xTlFGYmxPVzFW?oc=5",
+   "u": "https://estate.ltn.com.tw/article/29689",
    "src": "自由時報",
    "at": 1797475200000,
    "cats": [
@@ -2247,7 +2678,7 @@
   },
   {
    "t": "加拿大亞伯達省政府遭駭 官員證實部分民眾個資外洩",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZbjgzTnM2Y1hnR3k5NzdmQ2hvZmFtMEhNQ0VjTHZ1R1pQVmR2bGthYmhqR0dpUndnTjFlMU04bE1jdWpJeTZOc0k2SFVIaE9kVVE?oc=5",
+   "u": "https://n.yam.com/Article/20261217729070",
    "src": "蕃新聞",
    "at": 1797474374000,
    "cats": [
@@ -2280,7 +2711,7 @@
   },
   {
    "t": "央行今天開會！第二戶房貸鬆綁後的買氣有回來嗎？",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DbnFNbDRFb2xSU2NuN3REWUU4SEt4d09IZzBCcm85MzBPMzBSX2FCeHBWNC1lTHZhNVhEZi1BUXdydHdHTFJQZk9ZZmRUVW1qMUtMYkZXcE9YVHA2Q2QtZ3VjUno5WGMzRFRz0gFwQVVfeXFMT0xJNEJqRHNreEgwZUFyQlVIOEdmdjZ2djdfc1FWR0NLRFZubkxnS2E4bFBnZFZhcXhudkdHT3ZzbHozU2xBQTJiVjVfcGIxWS1xS1JxSm5QQVZqY3FQTlhYaUFhM09OZnFJdFlqQUdSVw?oc=5",
+   "u": "https://news.housefun.com.tw/news/article/979000492064.html",
    "src": "好房網News",
    "at": 1797474104000,
    "cats": [
@@ -2341,7 +2772,7 @@
   },
   {
    "t": "鄰屋牆占用0.7平方米！他怒告拆牆還討修壁癌費 法官：拆牆屋會倒不准",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZVVoU1oxbzNxSnZoUUZrMFhSVGdvbkdxenRSRVVxZU9JOTJoeDlScHFXMnZhRE4wVEs0TXpLb19COHphMExVTWI3dEZESHBwVDR2SGZYWGhjMVZtSW8w?oc=5",
+   "u": "https://house.chinatimes.com/20261217002280-264401",
    "src": "中時新聞網",
    "at": 1797473340000,
    "cats": [
@@ -2383,6 +2814,16 @@
    "id": "p41yoq"
   },
   {
+   "t": "【即時新聞】美國30年期房貸利率降至7.15%創5週新低，高利率仍持續壓抑房地產市場- 股市爆料同學會",
+   "u": "https://www.cmoney.tw/forum/article/191836899",
+   "src": "CMoney",
+   "at": 1797472621000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1suqz9y"
+  },
+  {
    "t": "信用管制放寬就有買氣？公股銀：先看銀行敢不敢貸、排撥排多久",
    "u": "https://newsdaily.tw/news/bo2v7roi4ng",
    "src": "newsdaily.tw",
@@ -2404,7 +2845,7 @@
   },
   {
    "t": "公股銀：信用管制若再鬆綁 明年房市有撐",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90cGxaNEJuWjN5T3pNdmlhcVdQRWZRVXNLcG5TVmE4dzBXMUFVd0QxS2lwSG9tc2x0OURKQXFrSTMzdmZ2QU9ra2oyUWo1TW92aUlJWnBzRS12ZEFseHJsLVN5U3A?oc=5",
+   "u": "https://news.twhg.com.tw/re_news_details.php?ojb=61439",
    "src": "台灣房屋",
    "at": 1797472279000,
    "cats": [
@@ -2498,6 +2939,16 @@
    "id": "b32evf"
   },
   {
+   "t": "澳元邁入2027年，市場押注澳儲行下一步將降息",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLTZobTFSc1ZfQmhkNHJvcHc5R0tIR1lvQWs3WG1DTDNNRXNuT2x1d2lJZzBjWldlT3l0OHN5SWl0SVNpNjA3NWNDU3RWMmtZamxPb2tGbUNCM0otbG9YTHdIS2VrWUJaZXFVclcyQ240Ul9jT1ZjRjFnMkJ2U3RDTnJ6cjc3bTdfdEw3S082cWVxZGpxcS1ucjR2OHU0WV8td3hqSEUycHJzSVJ1d19YajlOLWpzdklqdG0yeA?oc=5",
+   "src": "FXStreet",
+   "at": 1797470688000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1l80c94"
+  },
+  {
    "t": "痛批政府「養套殺」！李同榮：央行升息應有配套防房市窒息",
    "u": "https://money.udn.com/money/amp/story/5621/9945233",
    "src": "經濟日報",
@@ -2516,6 +2967,16 @@
     "rate"
    ],
    "id": "198kaa2"
+  },
+  {
+   "t": "互換市場預計澳大利亞央行明年5月首次降息概率降至58%",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBeE9Tamg3RlZWVUR1TXlBYUkzTVJsaEJTcXF6R21uaGMwNHpmcHBrWVpBNHlfbnFZaGR6bzYybmdIcFZSanBFdzFoM3NVa1pLazRINWxoWWh0anNZcDZLZXRlLWE?oc=5",
+   "src": "觀點網",
+   "at": 1797469390000,
+   "cats": [
+    "rate"
+   ],
+   "id": "3m9tr1"
   },
   {
    "t": "謝國樑赴愛四路勘查防汛 啟動大型抽水機、推動防災型都更從根本改善淹水",
@@ -2646,6 +3107,7 @@
    "src": "PeoPo 公民新聞",
    "at": 1797467100000,
    "cats": [
+    "build",
     "dispute"
    ],
    "id": "fsjbz4"
@@ -2792,6 +3254,16 @@
    ],
    "id": "ko5dpg",
    "dup": 1
+  },
+  {
+   "t": "討論牆 | 六都9月房市「開紅盤」！交易量月增逾1成 前9月幾乎追平去年",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yUTBZc3FVanByYUtwdVZ4bEZfT1Z3bmZ3Z0tmbGVPMWdhRkQtUnJ6b1JSMnh5N2FkT3F4b2l5Q29DMFZudkx0TVhMQURDbUd0bUQtUkxZcG1zY0tEMVQtdmYzT1M?oc=5",
+   "src": "LINE TODAY",
+   "at": 1797459150000,
+   "cats": [
+    "market"
+   ],
+   "id": "11cogpt"
   },
   {
    "t": "捷運萬大線一期 進入自動駕駛測試",
@@ -3140,6 +3612,16 @@
    "id": "z4d56k"
   },
   {
+   "t": "本周英歐日央行料接力升息 債市屏息觀望高利率時代",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wd2NjOEd5RDBxSVh5MUdsOXJYS3RpUlcySmlmejNMNEx1RmpSTlpsclpxVWFnZVdCQTE5MkNTZjhOOVdsYzN5akxyYTlrVnc?oc=5",
+   "src": "鉅亨網",
+   "at": 1797427913000,
+   "cats": [
+    "rate"
+   ],
+   "id": "sfg00z"
+  },
+  {
    "t": "台中豪宅崩了？總價4千萬成分水嶺 1表看9大總價帶漲跌",
    "u": "https://fuhouse.setn.com/news/1956886",
    "src": "富房網",
@@ -3472,6 +3954,16 @@
    "id": "o8ji92"
   },
   {
+   "t": "基隆首件公辦都更案 招商成功",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoWmtHNXZzOW9uLW1rX01EbmVuMnVoUUpyMFdYRGh3V25PbVRKaUtiRnJWbGU3Q200ZHhzUzJNRmNOWFo4SGZNeXpoYmNKcGkyMUVYUg?oc=5",
+   "src": "臺灣導報",
+   "at": 1797416528000,
+   "cats": [
+    "policy"
+   ],
+   "id": "1iz7cvo"
+  },
+  {
    "t": "萬大線無人駕駛重大進展！列車主線自動駕駛測試 發車、停靠全交給系統",
    "u": "https://www.taiwanhot.net/news/1157342/%E8%90%AC%E5%A4%A7%E7%B7%9A%E7%84%A1%E4%BA%BA%E9%A7%95%E9%A7%9B%E9%87%8D%E5%A4%A7%E9%80%B2%E5%B1%95%EF%BC%81%E5%88%97%E8%BB%8A%E4%B8%BB%E7%B7%9A%E8%87%AA%E5%8B%95%E9%A7%95%E9%A7%9B%E6%B8%AC%E8%A9%A6+%E7%99%BC%E8%BB%8A%E3%80%81%E5%81%9C%E9%9D%A0%E5%85%A8%E4%BA%A4%E7%B5%A6%E7%B3%BB%E7%B5%B1",
    "src": "台灣好新聞",
@@ -3711,6 +4203,16 @@
    ],
    "id": "sf6fdr",
    "dup": 1
+  },
+  {
+   "t": "“八年四線通” 新北捷運路網全國第一“四環八線衝”2035年邁向189公里182站 | 綜合 | 要聞",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GQkRHV0dRamRJbDB5Q3dkMlBTVUEtX3RPNnBrT2dmUmVzbHdVRlJvQlNWR0hfcDRYeVJtVHYzQzJRSDRWeDFTRDVFeG5mMjRjZ3VzNjEtOFRTSnZpNHctQi1KMDZfLWxrNjZULXRaU2YwUQ?oc=5",
+   "src": "UDN",
+   "at": 1797410218000,
+   "cats": [
+    "local"
+   ],
+   "id": "1pw7bw0"
   },
   {
    "t": "璞園董座看央行明天升息 房貸利率3%是警戒線",
@@ -4924,6 +5426,16 @@
    "id": "xprnt2"
   },
   {
+   "t": "工業地產熱，建商購地續縮手！寶佳、興富發、華固居前三",
+   "u": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOaEkwb0ZCNDRWYUo0UFg3azRoXzIzRTFmdm9mNTVZZWpOZWdUY3FoRTYwbHJxRW1EYnJvNWV4bklRcUQxeUh2cWYwSDZvOEppRTU0WV9qb1RhTUdDbHF5ZFJVaTRvS0dXTGlmaEJRSzBMdk9pc0hfbi0wMXltOVk4Z0syRk9Mb1B1RnR0SnhlM0hQVXVHVXRKM0FYTVg3c0JCYXpXS3FqcUhBemlSYjZnanBOVHBfTzBRSG9sRHE4SXI2THM4Z0tlTVZORHZScTJ4Q1UtZXpPZWN0MTBNbkxiaEtHbmZaTW9RVmxydzZYTWV1M2EyQ2Jhc1V3d3F6MmI3MW93bnloUW5jTFg2U3VjT0p2RkpoY2lNMUFVN2VUSlNnQVpuNWJWX2Z4LWVodHhwNDg3UGxmSDhQUTRDZURXVjdpSEJ5LUotWDQ2eS02NnVhZ2ZqSFRyYmVRTDRwWDNj?oc=5",
+   "src": "Yahoo新聞",
+   "at": 1797353649000,
+   "cats": [
+    "build"
+   ],
+   "id": "ub58l0"
+  },
+  {
    "t": "股票抵繳遺產稅 緊盯「被繼承人死亡日」、「申請抵繳日」兩個時點",
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4WDNqUXBPTGpxWDJGNmV3clczZTNVOTNJa1NRSEVNNUJFUkZwaTBKRG1PV1FJSnpHR3Izd0NIU1hHUkhHREtWUTQ4cWJ0R3dX0gFWQVVfeXFMUE9ZTzVwSVpKb2RxejRlc1pVLXRLWHQ0ZFQzZTVQMVZOOFRkYVFoaWdManFBOVh4T2psU3AwVVZGdGFLQW13MmpISklmTnhybnpnY2tPeFE?oc=5",
    "src": "UDN",
@@ -5074,6 +5586,16 @@
    "id": "1wp0um0"
   },
   {
+   "t": "眼袋處理不只是脂肪移除 內外開術式與眼周條件成評估關鍵",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xUk55R1RMOTA0b25iQVhYWjVrLVg0VFNkeDEyWTFLRlRqdFpGU2duVG43eXF2OXY4Mi1xZ2hMaDRrcGtOQ1FPajFyRWxYTzQ?oc=5",
+   "src": "品傳媒",
+   "at": 1797333799000,
+   "cats": [
+    "market"
+   ],
+   "id": "ms8bn0"
+  },
+  {
    "t": "高雄11月移轉棟數年增近2成 「這區」單月暴增156％",
    "u": "https://house.chinatimes.com/20261215004044-264401",
    "src": "中時新聞網",
@@ -5114,6 +5636,16 @@
     "market"
    ],
    "id": "67an2o"
+  },
+  {
+   "t": "國旅住宿補助12/31截止 觀光署研議未來直接補給旅客 業者抬價遭質疑",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iOFNZdFZoRFNYdkc5dklURUpVdjd5TExJZlhYVy1NZ2RCYzU5Y0R3bjhvT0FFRUIyU3NqclIza0V0QjhIZkEwMjI1UEIzbXM?oc=5",
+   "src": "品傳媒",
+   "at": 1797331240000,
+   "cats": [
+    "market"
+   ],
+   "id": "m4o4u7"
   },
   {
    "t": "新莊兩處市地重劃 限半年內搬遷",
@@ -5399,7 +5931,7 @@
     "build"
    ],
    "id": "rhxjzj",
-   "dup": 1
+   "dup": 2
   },
   {
    "t": "美太空軍攜手新創驗證在軌加油 助軍用衛星突破燃料限制",
@@ -6800,7 +7332,8 @@
     "policy",
     "market"
    ],
-   "id": "s5pn0j"
+   "id": "s5pn0j",
+   "dup": 1
   },
   {
    "t": "21世紀不動產發布2026年度房市觀察 26.1萬棟創十年新低、2027年等待三大資金動能回流",
@@ -8742,6 +9275,16 @@
     "tax"
    ],
    "id": "k94uvq"
+  },
+  {
+   "t": "公辦都更聯合招商！南區喜樹灣裡、東區新都心釋出近7公頃開發契機！",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LeGlmSmdpUVluX0pQZWtfc1ZIR0tHbVl0OTBMME40T2FqRVR4VThsNV9UNkpXcEF2a2ZXNEJIR0ZOMHZBZFhCbWxSbUVidUhpU1VjUThkNk5nbWFOc2Fz?oc=5",
+   "src": "中時新聞網",
+   "at": 1797219241000,
+   "cats": [
+    "policy"
+   ],
+   "id": "19duu2y"
   },
   {
    "t": "房市今年疲弱收尾 李同榮估2027年有8大趨勢：版圖將再大洗牌！",
@@ -11491,6 +12034,16 @@
    "id": "1buron9"
   },
   {
+   "t": "美國電網供電吃緊 逾半數工商業轉向自備發電",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNZk1kcE9ud3dMYVJ0a1V6Qk5GY0FlaGh6UGNOTHJrY1FxaFNRYzJxT3lkaHVVV3FOZ0ROOEJpYWdFM2ZIU0xQQzhvUm80NnZ0MEE?oc=5",
+   "src": "蕃新聞",
+   "at": 1796985653000,
+   "cats": [
+    "rate"
+   ],
+   "id": "1aatazu"
+  },
+  {
    "t": "房市冷到房仲也吃不消！兩年銷售額少260億交易量恐創近10年新低- 生活新聞",
    "u": "https://news.pchome.com.tw/living/m00363/20261211/index-79698416092201363009.html",
    "src": "PChome Online 新聞",
@@ -12043,6 +12596,16 @@
     "build"
    ],
    "id": "1x2i3hg"
+  },
+  {
+   "t": "遺贈稅新制上路 永慶房屋教你 過戶房產給子女 贈與或繼承如何最省稅？",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51RmNRd2RZTVdidm1sZ0JVMDVsVFpIMlZVM3BXN0pQZTJfODBJUXBoZ3RJUFNkTmpfblFYZFRobDFoNGJ3VnBnd2pvYXI3QnA3d3ByMjlxaExvSVoyX05HS25PYVh4THNTbWpFSldMVDFoY1ktQXc?oc=5",
+   "src": "LINE TODAY",
+   "at": 1796976000000,
+   "cats": [
+    "tax"
+   ],
+   "id": "749u9x"
   },
   {
    "t": "臺南公辦都更聯合招商！ 南區喜樹灣裡、東區新都心釋出近7公頃開發契機",
@@ -13630,6 +14193,16 @@
     "build"
    ],
    "id": "r7c60q"
+  },
+  {
+   "t": "不當過客！南珉貞搶下45年老字號代言 甜喊「想一直留在台灣」",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYY21tc3FtY0pyQWRTSlEyN2JNbm5pUk5FdWR5c3M3aklZSGdhZUdEYkpuQ0dDaVEwN0ZpMERPME5uekRuem04ZmRNdG45Rzg?oc=5",
+   "src": "品傳媒",
+   "at": 1796933284000,
+   "cats": [
+    "market"
+   ],
+   "id": "se7o3z"
   },
   {
    "t": "獨家／Joeman風暴！豪宅被起底違規使用 新北工務局將會勘：最重罰30萬",
@@ -16259,6 +16832,16 @@
     "rate"
    ],
    "id": "1d7spbi"
+  },
+  {
+   "t": "「大車真的看不到我！」南投推交通安全體驗 長輩親身感受內輪差危機",
+   "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Rai1DQnhCTUtJcVgwb0ZNSFFFaV9vTGREemZKY1p5ZG5FaEVrcDZtUEdWUTJfODZPQnNFakNWak9PN3JTaVd2LWlBMjJYakU?oc=5",
+   "src": "品傳媒",
+   "at": 1796858146000,
+   "cats": [
+    "market"
+   ],
+   "id": "7qek86"
   },
   {
    "t": "蔣萬安看過來！ 專家：都更制度接不住屋主",
@@ -21458,335 +22041,6 @@
    ],
    "kw": "塭仔圳",
    "id": "1cuhly5"
-  },
-  {
-   "t": "新店曦新北公辦都更添指標- 日報",
-   "u": "https://www.ctee.com.tw/news/20261208700192-439901",
-   "src": "工商時報",
-   "at": 1796670000000,
-   "cats": [
-    "policy"
-   ],
-   "id": "28x791"
-  },
-  {
-   "t": "專家一致預期：加拿大央行將再度升息，加幣靜待方向指引",
-   "u": "https://www.tmgm.com/cht/analysis/market-news/article/experts-agree-boc-set-for-another-hike-as-canadian-dollar-awaits-guidance-202612071815",
-   "src": "www.tmgm.com",
-   "at": 1796667638000,
-   "cats": [
-    "rate"
-   ],
-   "id": "5lzjik"
-  },
-  {
-   "t": "〈房產〉雙北購屋主力總價帶全面上移 新北1000-2000萬元撐起近半市場",
-   "u": "https://br.tradingview.com/news/cnyes:850a97045acdf:0/",
-   "src": "TradingView",
-   "at": 1796666844000,
-   "cats": [
-    "market"
-   ],
-   "id": "1sf91gp"
-  },
-  {
-   "t": "兩次升息在即，加元走貶",
-   "u": "https://www.tmgm.com/cht/analysis/market-news/article/canadian-dollar-loses-ground-as-twin-rate-hikes-loom-202612071749",
-   "src": "www.tmgm.com",
-   "at": 1796666064000,
-   "cats": [
-    "rate"
-   ],
-   "id": "1vlhcmt"
-  },
-  {
-   "t": "專家一致認為：澳洲央行不急於降息，澳幣靜待利率決議",
-   "u": "https://www.tmgm.com/cht/analysis/market-news/article/experts-agree-rba-in-no-rush-to-cut-rates-as-australian-dollar-awaits-decision-202612071747",
-   "src": "www.tmgm.com",
-   "at": 1796665945000,
-   "cats": [
-    "rate"
-   ],
-   "id": "cm6x3i"
-  },
-  {
-   "t": "偏鷹派的澳大利亞聯儲維持利率不變會支持澳元嗎？",
-   "u": "https://www.fxstreet.hk/news/zhuan-jia-zhi-ren-wei-ao-yuan-deng-dai-jue-yi-zhi-ji-ao-zhou-lian-chu-bu-ji-yu-jiang-xi-202612071749",
-   "src": "FXStreet",
-   "at": 1796665767000,
-   "cats": [
-    "rate"
-   ],
-   "id": "1ktkbiv"
-  },
-  {
-   "t": "廣東省稅務局發佈土地增值稅清算新規2027年1月1日起實施",
-   "u": "https://www.guandian.hk/article/20261208/10092640.html",
-   "src": "觀點網",
-   "at": 1796663056000,
-   "cats": [
-    "tax"
-   ],
-   "id": "1vyv0kl"
-  },
-  {
-   "t": "「青安3.0」上路 蛋黃區不再穩贏！4種條件全中的產品才能吸引買方",
-   "u": "https://today.line.me/tw/v3/posts/list/article/oqRzro6",
-   "src": "LINE TODAY",
-   "at": 1796662878000,
-   "cats": [
-    "rate"
-   ],
-   "id": "getn9s"
-  },
-  {
-   "t": "2026年房市代表字 「凍」字排第一名",
-   "u": "https://money.udn.com/money/amp/story/5621/9925882",
-   "src": "經濟日報",
-   "at": 1796662413000,
-   "cats": [
-    "rate",
-    "policy",
-    "market",
-    "build"
-   ],
-   "id": "yq70yf",
-   "dup": 1
-  },
-  {
-   "t": "2026年房市代表字「凍」字排第一名| 房產新訊",
-   "u": "https://house.udn.com/house/story/123589/9925882?form=udn_ch2_common3_cate",
-   "src": "udn房地產",
-   "at": 1796662413000,
-   "cats": [
-    "rate",
-    "market"
-   ],
-   "id": "jm27bk"
-  },
-  {
-   "t": "巴西里拉：巴西央行高利率料有助緩和貶值壓力 – BBH",
-   "u": "https://www.tmgm.com/cht/analysis/market-news/article/brazilian-real-high-bcb-rates-seen-cushioning-downside-bbh-202612071619",
-   "src": "www.tmgm.com",
-   "at": 1796660627000,
-   "cats": [
-    "rate"
-   ],
-   "id": "kiaptm"
-  },
-  {
-   "t": "【即時新聞】高利率重擊美國房市，成屋銷售創16年新低牽動Vanguard房地產ETF(VNQ)",
-   "u": "https://cmnews.com.tw/article/newsyoudeservetoknow-f08843e7-f257-11f1-9e24-3c87c5cfe90d",
-   "src": "CMoney投資網誌",
-   "at": 1796659493000,
-   "cats": [
-    "rate"
-   ],
-   "id": "1v7drnb"
-  },
-  {
-   "t": "「房子比男孩子有用」溫嵐聽媽媽的話砸6千萬富陽街置產| 房產",
-   "u": "https://www.setn.com/news/49717",
-   "src": "三立新聞",
-   "at": 1796659280000,
-   "cats": [
-    "kw"
-   ],
-   "kw": "塭仔圳",
-   "id": "rzqse"
-  },
-  {
-   "t": "2026年繼承改建房屋房地合一稅新制 持有期間、 取得成本及申報規定解析",
-   "u": "https://newsdaily.tw/news/zlghgwk5y4p",
-   "src": "newsdaily.tw",
-   "at": 1796659200000,
-   "cats": [
-    "tax",
-    "build"
-   ],
-   "id": "ofxu36"
-  },
-  {
-   "t": "加拿大央行：預期12月將升息至2.75% - 道明證券",
-   "u": "https://www.tmgm.com/cht/analysis/market-news/article/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536",
-   "src": "www.tmgm.com",
-   "at": 1796658583000,
-   "cats": [
-    "rate"
-   ],
-   "id": "c2f3t9"
-  },
-  {
-   "t": "去年瘋科技題材、今年只怕「貸不到款」！專家曝明年進入「挑房年」：議價空間變大了",
-   "u": "https://estate.ltn.com.tw/article/29582",
-   "src": "自由時報",
-   "at": 1796658000000,
-   "cats": [
-    "rate"
-   ],
-   "id": "a5o1iz"
-  },
-  {
-   "t": "貸款過不了、交屋怕違約？2026房市代表字「凍」重返榜首 這群人成最大苦主",
-   "u": "https://estate.ltn.com.tw/article/29582",
-   "src": "自由時報",
-   "at": 1796658000000,
-   "cats": [
-    "market",
-    "build",
-    "local"
-   ],
-   "id": "1s2qicl"
-  },
-  {
-   "t": "桃捷菓林、坑口站亮相！差一站房價差近10萬 「蛋白區」新案站上4字頭",
-   "u": "https://estate.ltn.com.tw/article/29589",
-   "src": "自由時報",
-   "at": 1796657640000,
-   "cats": [
-    "market"
-   ],
-   "id": "nc3ybe"
-  },
-  {
-   "t": "板橋男酒後潑汽油企圖縱火 警火速到場壓制逮人",
-   "u": "https://www.mirrormedia.mg/external/mirrordaily_102609",
-   "src": "鏡週刊Mirror Media",
-   "at": 1796657340000,
-   "cats": [
-    "local"
-   ],
-   "id": "11xk07j"
-  },
-  {
-   "t": "瑞士法郎：低殖利率拖累瑞郎，市場靜待瑞士央行決策 – BBH",
-   "u": "https://www.tmgm.com/zh-hant/analysis/market-news/article/swiss-franc-low-yields-weigh-on-chf-ahead-of-snb-decision-bbh-202612071518",
-   "src": "www.tmgm.com",
-   "at": 1796657009000,
-   "cats": [
-    "rate"
-   ],
-   "id": "14h1878"
-  },
-  {
-   "t": "瑞郎：低收益率令瑞郎承压，瑞士央行决议前夕– BBH",
-   "u": "https://www.fxstreet.hk/news/rui-lang-di-shou-yi-lu-ling-rui-lang-cheng-ya-rui-shi-yang-xing-jue-yi-qian-xi-bbh-202612071520",
-   "src": "FXStreet",
-   "at": 1796656815000,
-   "cats": [
-    "rate"
-   ],
-   "id": "to7mpw"
-  },
-  {
-   "t": "為什麼《紐約時報》比任何其他買家都更有能力為 Letterboxd 支付更高價格",
-   "u": "https://www.businessinsider.tw/article/10755",
-   "src": "Business Insider Taiwan",
-   "at": 1796655967000,
-   "cats": [
-    "policy"
-   ],
-   "id": "s8bwlw"
-  },
-  {
-   "t": "美國房市遭「利率長高」夾擊：中古屋銷售跌至16年低點、價格逼近轉跌邊緣",
-   "u": "https://cmnews.com.tw/article/cmoneyairesearcher-49dbb064-f24f-11f1-b81c-faf5a2dae3a3",
-   "src": "CMoney投資網誌",
-   "at": 1796655778000,
-   "cats": [
-    "market"
-   ],
-   "id": "z1luwc"
-  },
-  {
-   "t": "加拿大央行：12月升息，1月可能暫停升息 – NBC",
-   "u": "https://www.tmgm.com/cht/analysis/market-news/article/bank-of-canada-december-hike-and-likely-january-pause-nbc-202612071436",
-   "src": "www.tmgm.com",
-   "at": 1796654991000,
-   "cats": [
-    "rate"
-   ],
-   "id": "123v8al"
-  },
-  {
-   "t": "討論牆 | 各界關注新青安2.0方案調整方向（1）(圖)",
-   "u": "https://today.line.me/tw/v3/posts/list/article/nXKP3P1",
-   "src": "LINE TODAY",
-   "at": 1796654125000,
-   "cats": [
-    "rate"
-   ],
-   "id": "db6ltd"
-  },
-  {
-   "t": "獨家／內政部驚人結論「高房價與低生育無關」 專家批自圓其說：不科學",
-   "u": "https://www.setn.com/news/1435748",
-   "src": "三立新聞",
-   "at": 1796653654000,
-   "cats": [
-    "policy"
-   ],
-   "id": "1wir1vc"
-  },
-  {
-   "t": "台中住宅房價、結構雙變化？太平房價竟贏過北區、南區",
-   "u": "https://taichung-estate.com.tw/articles/detail.php?id=11430",
-   "src": "taichung-estate.com.tw",
-   "at": 1796652151000,
-   "cats": [
-    "market"
-   ],
-   "id": "dbdbhh"
-  },
-  {
-   "t": "影音／資產升級靠及早都更？ 一派觀點喊把握當前容積獎勵",
-   "u": "https://news.tvbs.com.tw/money/4056972",
-   "src": "TVBS新聞",
-   "at": 1796652000000,
-   "cats": [
-    "policy"
-   ],
-   "id": "ve07wm"
-  },
-  {
-   "t": "影音／財產留給子女注意！明年遺產稅、贈與稅免稅額同步調升 「遺產2295萬」以下免繳稅",
-   "u": "https://news.tvbs.com.tw/money/4060285",
-   "src": "TVBS新聞",
-   "at": 1796652000000,
-   "cats": [
-    "tax"
-   ],
-   "id": "9niyd1"
-  },
-  {
-   "t": "討論牆 | 雙北房市降溫誰撐盤？新莊高總價住宅狂成交",
-   "u": "https://today.line.me/tw/v3/posts/list/article/PGYrpRo",
-   "src": "LINE TODAY",
-   "at": 1796650852000,
-   "cats": [
-    "local"
-   ],
-   "id": "10mfe8o"
-  },
-  {
-   "t": "2千萬買房簽約後才知漏水！「驗屋時機」應往前？購屋民眾曝親身經驗",
-   "u": "https://www.setn.com/news/1901004",
-   "src": "三立新聞",
-   "at": 1796650223000,
-   "cats": [
-    "dispute"
-   ],
-   "id": "yz25lx"
-  },
-  {
-   "t": "不但拿刀砍還動用「七種武器之首」 新莊男慘遭悍女友「斷腳筋」",
-   "u": "https://www.mirrormedia.mg/external/mirrordaily_102597",
-   "src": "鏡週刊Mirror Media",
-   "at": 1796649120000,
-   "cats": [
-    "local"
-   ],
-   "id": "1jdubef"
   }
  ]
 }
