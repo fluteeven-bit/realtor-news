@@ -1,17 +1,17 @@
 {
- "scannedAt": "2026-12-20T00:59:50.749Z",
+ "scannedAt": "2026-12-20T08:13:05.994Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
    "failed": 0,
-   "items": 275,
+   "items": 274,
    "why": []
   },
   "policy": {
    "queries": 5,
    "failed": 0,
-   "items": 336,
+   "items": 335,
    "why": []
   },
   "tax": {
@@ -23,25 +23,25 @@
   "market": {
    "queries": 5,
    "failed": 0,
-   "items": 255,
+   "items": 251,
    "why": []
   },
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 65,
+   "items": 68,
    "why": []
   },
   "local": {
    "queries": 3,
    "failed": 0,
-   "items": 190,
+   "items": 191,
    "why": []
   },
   "dispute": {
    "queries": 2,
    "failed": 0,
-   "items": 92,
+   "items": 90,
    "why": []
   },
   "ptt": {
@@ -54,7 +54,7 @@
   "kw": {
    "queries": 5,
    "failed": 0,
-   "items": 89,
+   "items": 91,
    "why": []
   }
  },
@@ -84,7 +84,7 @@
    "src": "內政部",
    "ok": true,
    "items": 20,
-   "matched": 5,
+   "matched": 4,
    "why": null
   },
   "moi-draft": {
@@ -102,10 +102,10 @@
    "why": null
   }
  },
- "ms": 8929,
- "added": 12,
- "merged": 3,
- "resolved": 10,
+ "ms": 10117,
+ "added": 37,
+ "merged": 6,
+ "resolved": 31,
  "resolveFailed": 0,
- "total": 15235
+ "total": 15272
 }
