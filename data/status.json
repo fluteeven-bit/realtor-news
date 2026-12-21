@@ -1,48 +1,62 @@
 {
- "scannedAt": "2026-12-21T15:27:09.827Z",
+ "scannedAt": "2026-12-21T23:01:56.691Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
-   "failed": 0,
-   "items": 286,
-   "why": []
+   "failed": 1,
+   "items": 188,
+   "why": [
+    "HTTP 429"
+   ]
   },
   "policy": {
    "queries": 5,
-   "failed": 0,
-   "items": 338,
-   "why": []
+   "failed": 2,
+   "items": 138,
+   "why": [
+    "HTTP 429",
+    "HTTP 429"
+   ]
   },
   "tax": {
    "queries": 4,
-   "failed": 0,
-   "items": 138,
-   "why": []
+   "failed": 1,
+   "items": 98,
+   "why": [
+    "HTTP 429"
+   ]
   },
   "market": {
    "queries": 5,
-   "failed": 0,
-   "items": 258,
-   "why": []
+   "failed": 2,
+   "items": 177,
+   "why": [
+    "HTTP 429",
+    "HTTP 429"
+   ]
   },
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 75,
+   "items": 77,
    "why": []
   },
   "local": {
    "queries": 3,
-   "failed": 0,
-   "items": 200,
-   "why": []
+   "failed": 1,
+   "items": 106,
+   "why": [
+    "HTTP 429"
+   ]
   },
   "dispute": {
    "queries": 2,
-   "failed": 0,
-   "items": 88,
-   "why": []
+   "failed": 1,
+   "items": 36,
+   "why": [
+    "HTTP 429"
+   ]
   },
   "ptt": {
    "queries": 1,
@@ -53,11 +67,9 @@
   },
   "kw": {
    "queries": 5,
-   "failed": 1,
-   "items": 72,
-   "why": [
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 100,
+   "why": []
   }
  },
  "official": {
@@ -71,7 +83,7 @@
   "mof": {
    "src": "財政部",
    "ok": true,
-   "items": 1168,
+   "items": 1167,
    "matched": 128,
    "why": null
   },
@@ -104,10 +116,10 @@
    "why": null
   }
  },
- "ms": 17169,
- "added": 107,
- "merged": 13,
- "resolved": 92,
- "resolveFailed": 2,
- "total": 15527
+ "ms": 10333,
+ "added": 27,
+ "merged": 9,
+ "resolved": 15,
+ "resolveFailed": 5,
+ "total": 15554
 }
