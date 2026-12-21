@@ -1,29 +1,29 @@
 {
- "scannedAt": "2026-12-21T05:43:19.398Z",
+ "scannedAt": "2026-12-21T15:27:09.827Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
    "failed": 0,
-   "items": 272,
+   "items": 286,
    "why": []
   },
   "policy": {
    "queries": 5,
    "failed": 0,
-   "items": 336,
+   "items": 338,
    "why": []
   },
   "tax": {
    "queries": 4,
    "failed": 0,
-   "items": 137,
+   "items": 138,
    "why": []
   },
   "market": {
    "queries": 5,
    "failed": 0,
-   "items": 254,
+   "items": 258,
    "why": []
   },
   "build": {
@@ -35,13 +35,13 @@
   "local": {
    "queries": 3,
    "failed": 0,
-   "items": 194,
+   "items": 200,
    "why": []
   },
   "dispute": {
    "queries": 2,
    "failed": 0,
-   "items": 95,
+   "items": 88,
    "why": []
   },
   "ptt": {
@@ -53,9 +53,11 @@
   },
   "kw": {
    "queries": 5,
-   "failed": 0,
-   "items": 97,
-   "why": []
+   "failed": 1,
+   "items": 72,
+   "why": [
+    "HTTP 429"
+   ]
   }
  },
  "official": {
@@ -102,10 +104,10 @@
    "why": null
   }
  },
- "ms": 13674,
- "added": 75,
- "merged": 7,
- "resolved": 55,
- "resolveFailed": 4,
- "total": 15420
+ "ms": 17169,
+ "added": 107,
+ "merged": 13,
+ "resolved": 92,
+ "resolveFailed": 2,
+ "total": 15527
 }
