@@ -3,11 +3,6 @@
  "mortgage": {
   "months": [
    {
-    "ym": "2021-11",
-    "rate": 1.351,
-    "amount": 71906
-   },
-   {
     "ym": "2021-12",
     "rate": 1.355,
     "amount": 83021
@@ -301,13 +296,18 @@
     "ym": "2026-10",
     "rate": 2.312,
     "amount": 72789
+   },
+   {
+    "ym": "2026-11",
+    "rate": 2.357,
+    "amount": 52567
    }
   ],
-  "source": "https://www.cbc.gov.tw/tw/cp-302-194209-e9729-1.html",
-  "file": "https://www.cbc.gov.tw/tw/dl-229089-0619da40123b4a5087ad7f0caa34a640.html",
-  "title": "115年10月五大銀行新承做放款平均利率",
-  "published": "2026-11-20T08:20:00.000Z",
-  "next": "2026-12-22"
+  "source": "https://www.cbc.gov.tw/tw/cp-302-197391-7c8eb-1.html",
+  "file": "https://www.cbc.gov.tw/tw/dl-231330-8f22fd6ac6a241efb5326911b8e94551.html",
+  "title": "115年11月五大銀行新承做放款平均利率",
+  "published": "2026-12-22T08:20:00.000Z",
+  "next": "2027-01-21"
  },
  "policy": {
   "rediscount": 2.125,
@@ -358,5 +358,5 @@
   "date": "2026-12-17T08:48:00.000Z",
   "title": "中央銀行理監事聯席會議決議新聞稿"
  },
- "checkedAt": "2026-12-22T06:45:47.766Z"
+ "checkedAt": "2026-12-22T15:54:18.844Z"
 }
