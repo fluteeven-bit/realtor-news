@@ -1,62 +1,48 @@
 {
- "scannedAt": "2026-12-21T23:01:56.691Z",
+ "scannedAt": "2026-12-22T06:45:35.538Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
-   "failed": 1,
-   "items": 188,
-   "why": [
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 291,
+   "why": []
   },
   "policy": {
    "queries": 5,
-   "failed": 2,
-   "items": 138,
-   "why": [
-    "HTTP 429",
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 345,
+   "why": []
   },
   "tax": {
    "queries": 4,
-   "failed": 1,
-   "items": 98,
-   "why": [
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 143,
+   "why": []
   },
   "market": {
    "queries": 5,
-   "failed": 2,
-   "items": 177,
-   "why": [
-    "HTTP 429",
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 253,
+   "why": []
   },
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 77,
+   "items": 75,
    "why": []
   },
   "local": {
    "queries": 3,
-   "failed": 1,
-   "items": 106,
-   "why": [
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 206,
+   "why": []
   },
   "dispute": {
    "queries": 2,
-   "failed": 1,
-   "items": 36,
-   "why": [
-    "HTTP 429"
-   ]
+   "failed": 0,
+   "items": 90,
+   "why": []
   },
   "ptt": {
    "queries": 1,
@@ -68,7 +54,7 @@
   "kw": {
    "queries": 5,
    "failed": 0,
-   "items": 100,
+   "items": 111,
    "why": []
   }
  },
@@ -98,7 +84,7 @@
    "src": "內政部",
    "ok": true,
    "items": 20,
-   "matched": 3,
+   "matched": 4,
    "why": null
   },
   "moi-draft": {
@@ -112,14 +98,14 @@
    "src": "內政部（法規發布）",
    "ok": true,
    "items": 20,
-   "matched": 7,
+   "matched": 6,
    "why": null
   }
  },
- "ms": 10333,
- "added": 27,
- "merged": 9,
- "resolved": 15,
- "resolveFailed": 5,
- "total": 15554
+ "ms": 12238,
+ "added": 102,
+ "merged": 16,
+ "resolved": 85,
+ "resolveFailed": 0,
+ "total": 15656
 }
