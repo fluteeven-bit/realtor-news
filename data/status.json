@@ -1,17 +1,17 @@
 {
- "scannedAt": "2026-12-22T21:29:01.814Z",
+ "scannedAt": "2026-12-23T02:23:28.083Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
    "failed": 0,
-   "items": 325,
+   "items": 331,
    "why": []
   },
   "policy": {
    "queries": 5,
    "failed": 0,
-   "items": 345,
+   "items": 346,
    "why": []
   },
   "tax": {
@@ -29,19 +29,19 @@
   "build": {
    "queries": 2,
    "failed": 0,
-   "items": 73,
+   "items": 83,
    "why": []
   },
   "local": {
    "queries": 3,
    "failed": 0,
-   "items": 194,
+   "items": 200,
    "why": []
   },
   "dispute": {
    "queries": 2,
    "failed": 0,
-   "items": 94,
+   "items": 96,
    "why": []
   },
   "ptt": {
@@ -54,7 +54,7 @@
   "kw": {
    "queries": 5,
    "failed": 0,
-   "items": 94,
+   "items": 99,
    "why": []
   }
  },
@@ -102,10 +102,10 @@
    "why": null
   }
  },
- "ms": 9817,
- "added": 32,
+ "ms": 11005,
+ "added": 53,
  "merged": 10,
- "resolved": 28,
+ "resolved": 46,
  "resolveFailed": 0,
- "total": 15791
+ "total": 15844
 }
