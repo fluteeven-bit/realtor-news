@@ -142,14 +142,29 @@
     .it-t{font-size:14.5px}
     .listbox{padding:2px 10px 12px}
   }
+
+  /* ── 客戶版（網址加 ?client=1）：嵌在官網時用。藏掉自己人用的東西、換成官網配色 ── */
+  html.client{--navy:#1f5754;--navy2:#173f3d;--accent:#0f7c77;--bg:#fffaea;--card:#fffef8;--line:#f0e4c0;--text:#1f3d3b;--muted:#5f7573;--gold:#81d8d0}
+  html.client #kwBox, html.client #copyBrief, html.client .pick, html.client .tech,
+  html.client .cat[data-tab="kw"], html.client .cat[data-tab="ptt"], html.client #notices .notice.part{display:none}
+  html.client header.top{background:linear-gradient(180deg,#eaf7f5,#d3efec);color:var(--text)}
+  html.client .sub b{color:#0b615d}
+  html.client .topbar .when{background:#fffef8}
+  html.client .topbar .today{background:#fbe1d7;color:#8a3d33}
+  html.client .rate, html.client .catdesc, html.client .cats, html.client .tools, html.client .listbox,
+  html.client .cat, html.client .tools select, html.client .tools input{background:#fffef8}
+  html.client .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  html.client .cat.on .n{background:#fff;color:var(--accent)}
+  html.client .cat.on .t{color:#fff}
 </style>
+<script>if (new URLSearchParams(location.search).get("client") === "1") document.documentElement.classList.add("client");</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <div class="brand">志會買好房｜張裕志 整理</div>
     <h1>📰 房市最新情報 <small>—— 全台房地產今天發生什麼</small></h1>
-    <p class="sub">利率・政策・稅務・行情・建案・在地・糾紛・PTT，<b>每 2 小時自動掃一次並永久存檔</b>。官方來源：中央銀行、財政部、賦稅署、內政部。</p>
+    <p class="sub">利率・政策・稅務・行情・建案・在地・糾紛<span class="tech">・PTT</span>，<b>每 2 小時自動掃一次並永久存檔</b>。官方來源：中央銀行、財政部、賦稅署、內政部。</p>
     <div class="topbar">
       <span class="today" id="todayN">今日 …</span>
       <span class="when" id="when">讀取中…</span>
@@ -202,8 +217,8 @@
 </main>
 
 <footer>
-  標題連到原始報導，內容版權屬各媒體與機關。熱度＝同一則有幾家媒體報導；PTT 是推文數。<br>
-  資料每 2 小時由 GitHub Actions 自動更新・<a href="data/status.json" target="_blank" rel="noopener">這一次各來源的狀態</a>
+  標題連到原始報導，內容版權屬各媒體與機關。熱度＝同一則有幾家媒體報導；<span class="tech">PTT 是推文數。</span><br>
+  資料每 2 小時自動更新<span class="tech">（GitHub Actions）・<a href="data/status.json" target="_blank" rel="noopener">這一次各來源的狀態</a></span>
 </footer>
 <div class="toast" id="toast"></div>
 
