@@ -1,12 +1,14 @@
 {
- "scannedAt": "2026-12-23T19:00:23.181Z",
+ "scannedAt": "2026-12-24T00:24:02.099Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
-   "failed": 0,
-   "items": 317,
-   "why": []
+   "failed": 1,
+   "items": 219,
+   "why": [
+    "HTTP 429"
+   ]
   },
   "policy": {
    "queries": 5,
@@ -17,13 +19,13 @@
   "tax": {
    "queries": 4,
    "failed": 0,
-   "items": 146,
+   "items": 144,
    "why": []
   },
   "market": {
    "queries": 5,
    "failed": 0,
-   "items": 253,
+   "items": 257,
    "why": []
   },
   "build": {
@@ -40,9 +42,11 @@
   },
   "dispute": {
    "queries": 2,
-   "failed": 0,
-   "items": 93,
-   "why": []
+   "failed": 1,
+   "items": 38,
+   "why": [
+    "HTTP 429"
+   ]
   },
   "ptt": {
    "queries": 1,
@@ -53,18 +57,20 @@
   },
   "kw": {
    "queries": 5,
-   "failed": 0,
-   "items": 107,
-   "why": []
+   "failed": 1,
+   "items": 65,
+   "why": [
+    "HTTP 429"
+   ]
   }
  },
  "official": {
   "cbc": {
    "src": "中央銀行",
-   "ok": false,
-   "items": 0,
-   "matched": 0,
-   "why": "回應不是 RSS（可能被擋或改版）"
+   "ok": true,
+   "items": 500,
+   "matched": 80,
+   "why": null
   },
   "mof": {
    "src": "財政部",
@@ -102,10 +108,10 @@
    "why": null
   }
  },
- "ms": 18286,
- "added": 82,
- "merged": 14,
- "resolved": 71,
- "resolveFailed": 0,
- "total": 16045
+ "ms": 7226,
+ "added": 25,
+ "merged": 4,
+ "resolved": 19,
+ "resolveFailed": 1,
+ "total": 16070
 }
