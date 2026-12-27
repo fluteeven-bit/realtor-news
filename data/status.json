@@ -1,48 +1,74 @@
 {
- "scannedAt": "2026-12-27T18:53:11.221Z",
+ "scannedAt": "2026-12-27T23:57:09.936Z",
  "mode": "scan",
  "cats": {
   "rate": {
    "queries": 4,
-   "failed": 0,
-   "items": 269,
-   "why": []
+   "failed": 4,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "policy": {
    "queries": 5,
-   "failed": 0,
-   "items": 285,
-   "why": []
+   "failed": 5,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "tax": {
    "queries": 4,
-   "failed": 0,
-   "items": 180,
-   "why": []
+   "failed": 4,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "market": {
    "queries": 5,
-   "failed": 0,
-   "items": 287,
-   "why": []
+   "failed": 5,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "build": {
    "queries": 2,
-   "failed": 0,
-   "items": 87,
-   "why": []
+   "failed": 2,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "local": {
    "queries": 3,
-   "failed": 0,
-   "items": 179,
-   "why": []
+   "failed": 3,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "dispute": {
    "queries": 2,
-   "failed": 0,
-   "items": 86,
-   "why": []
+   "failed": 2,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503"
+   ]
   },
   "ptt": {
    "queries": 1,
@@ -53,9 +79,13 @@
   },
   "kw": {
    "queries": 5,
-   "failed": 0,
-   "items": 91,
-   "why": []
+   "failed": 5,
+   "items": 0,
+   "why": [
+    "HTTP 503",
+    "HTTP 503",
+    "HTTP 503"
+   ]
   }
  },
  "official": {
@@ -102,10 +132,10 @@
    "why": null
   }
  },
- "ms": 9856,
- "added": 47,
- "merged": 16,
- "resolved": 25,
+ "ms": 81314,
+ "added": 0,
+ "merged": 0,
+ "resolved": 0,
  "resolveFailed": 0,
  "total": 16741
 }
