@@ -1,7 +1,7 @@
 // 離線測試：node test.mjs（不連網路）。真實資料走不到的路線（升息、降息、被擋、格式改版）用假資料測。
 import assert from "node:assert/strict";
 import { parseRss, parsePttIndex, titleKey, hashId } from "./lib/core.mjs";
-import { parseFiveBank, parseDecision, parseRocDate, nextRelease } from "./lib/rates.mjs";
+import { parseFiveBank, parseDecision, parseRocDate, nextRelease, actionText, updateRates } from "./lib/rates.mjs";
 import { CATS, OFFICIAL } from "./lib/sources.mjs";
 
 let n = 0;
@@ -61,17 +61,28 @@ t("理監事會：維持不變", () => {
   assert.equal(p.action, "維持不變");
 });
 
-t("理監事會：升息 1 碼（真實資料目前走不到，用假資料）", () => {
+t("理監事會：0.125 是升息半碼，不是 1 碼（2026/12/17 的真實數字）", () => {
   const p = parseDecision("<p>本行重貼現率、擔保放款融通利率及短期融通利率，分別由年息2%、2.375%及4.25%調升為2.125%、2.5%及4.375%。</p>");
   assert.equal(p.rediscount, 2.125);
   assert.equal(p.before.rediscount, 2);
-  assert.equal(p.action, "升息 1 碼（12.5 個基點）");
+  assert.equal(p.action, "升息半碼（12.5 個基點）");
 });
 
-t("理監事會：降息半碼", () => {
+t("理監事會：降 0.0625 不是整數碼也不是半碼，直接寫百分點", () => {
   const p = parseDecision("<p>本行重貼現率、擔保放款融通利率及短期融通利率，分別由年息2%、2.375%及4.25%調降為1.9375%、2.3125%及4.1875%。</p>");
   assert.equal(p.rediscount, 1.9375);
-  assert.equal(p.action, "降息 0.5 碼（6.25 個基點）");
+  assert.equal(p.action, "降息 0.0625 個百分點（6.25 個基點）");
+});
+
+t("1 碼＝0.25 個百分點：半碼、1 碼、1 碼半、2 碼都叫對名字", () => {
+  assert.deepEqual([[2, 2.125], [2, 2.25], [2.25, 1.875], [1.5, 2], [2, 2]].map(([a, b]) => actionText(a, b)), ["升息半碼（12.5 個基點）", "升息 1 碼（25 個基點）", "降息 1 碼半（37.5 個基點）", "升息 2 碼（50 個基點）", "維持不變"]);
+});
+
+const old = { policy: { rediscount: 2.125, before: { rediscount: 2 }, action: "升息 1 碼（12.5 個基點）", source: "x" } };
+const [healed, same, none] = [await updateRates([], old), await updateRates([], { policy: { rediscount: 2, before: null, action: "維持不變" } }), await updateRates([], {})];   // t() 不等非同步，先跑完再驗
+t("存著的舊說法會用數字重算，不用等下一次開會", () => {
+  assert.equal(healed.policy.action, "升息半碼（12.5 個基點）"); assert.equal(healed.policy.source, "x");
+  assert.equal(same.policy.action, "維持不變"); assert.equal(none.policy, undefined);
 });
 
 t("理監事會：找不到那一句時重貼現率是 null（不可以變成 0）", () => {
