@@ -531,7 +531,12 @@
       for (const it of list) lines.push(`・${it.t}（${it.src}）`, it.u);
       lines.push("");
     }
-    lines.push("整理：志會買好房｜張裕志");
+    // 給客戶的固定署名（2026-12-29 拍板）；正本是 work-portal/send-lib.js 的 ME，改了要一起改
+    lines.push("張裕志 Evan",
+      "不動產經紀營業員 (95)登字第070688號",
+      "電話／LINE：0916-688-851",
+      "官網　志會買好房：https://realtor-profile-site.vercel.app",
+      "FB 社團：新北市.台北市｜賣房買房｜預售屋 新成屋 中古屋 不動產討論交流平臺");
     return lines.join("\n");
   }
   async function copyBrief() {
