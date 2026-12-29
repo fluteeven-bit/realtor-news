@@ -1,6 +1,6 @@
 # 📰 房市最新情報
 
-全台房地產的利率、政策、稅務、行情、建案、在地（新北）、糾紛與 PTT 房屋板，每 2 小時自動掃一次並永久存檔。
+全台房地產的利率、政策、稅務、行情、建案、在地（新北）、糾紛與 PTT 房屋板，每天自動掃（通常 2～4 次）並永久存檔。
 
 網址：https://fluteeven-bit.github.io/realtor-news/
 
@@ -22,7 +22,7 @@
 - `data/archive/YYYY-MM.json`：每月一份、一行一則，永久累積。
 - `data/latest.json`：最近 10 天；`data/rates.json`：利率看板；`data/status.json`：這次各來源有沒有讀到。
 - `test.mjs`：離線測試（排程每次掃描前先跑）。
-- `.github/workflows/scan.yml`：排程（每 2 小時）。
+- `.github/workflows/scan.yml`：排程（設定每 2 小時，但 GitHub 會跳過，實際一天通常 2～4 次）。
 
 ## 規矩
 

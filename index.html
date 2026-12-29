@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>房市最新情報｜志會買好房</title>
-<meta name="description" content="全台房地產的利率、政策、稅務、行情、建案、糾紛與 PTT 討論，每 2 小時自動整理一次。">
+<meta name="description" content="全台房地產的利率、政策、稅務、行情、建案、糾紛與 PTT 討論，每天自動整理，通常 2～4 次。">
 <style>
   :root{
     --navy:#0f2a4a; --navy2:#173a63; --accent:#003C7D; --orange:#F28A00; --gold:#D8A246;
@@ -164,7 +164,7 @@
   <div class="wrap">
     <div class="brand">志會買好房｜張裕志 整理</div>
     <h1>📰 房市最新情報 <small>—— 全台房地產今天發生什麼</small></h1>
-    <p class="sub">利率・政策・稅務・行情・建案・在地・糾紛<span class="tech">・PTT</span>，<b>每 2 小時自動掃一次並永久存檔</b>。官方來源：中央銀行、財政部、賦稅署、內政部。</p>
+    <p class="sub">利率・政策・稅務・行情・建案・在地・糾紛<span class="tech">・PTT</span>，<b>每天自動更新（通常 2～4 次）並永久存檔</b>。官方來源：中央銀行、財政部、賦稅署、內政部。</p>
     <div class="topbar">
       <span class="today" id="todayN">今日 …</span>
       <span class="when" id="when">讀取中…</span>
@@ -187,7 +187,7 @@
       <button class="btn primary" id="kwAdd">＋ 加入</button>
     </div>
     <div class="chips" id="kwChips"></div>
-    <p class="hint" style="margin:10px 0 0">藍色的是<b>每 2 小時自動去 Google 新聞多掃一輪</b>的固定追蹤字（要增減跟 Claude 說）；黃色是你自己加的，只在這個瀏覽器裡，用來從所有分類裡挑出相關的。</p>
+    <p class="hint" style="margin:10px 0 0">藍色的是<b>每次更新都會去 Google 新聞多掃一輪</b>的固定追蹤字（要增減跟 Claude 說）；黃色是你自己加的，只在這個瀏覽器裡，用來從所有分類裡挑出相關的。</p>
   </details>
 
   <div class="catbar"><b>🗂 分類</b><span id="catSum">讀取中…</span></div>
@@ -218,7 +218,7 @@
 
 <footer>
   標題連到原始報導，內容版權屬各媒體與機關。熱度＝同一則有幾家媒體報導；<span class="tech">PTT 是推文數。</span><br>
-  資料每 2 小時自動更新<span class="tech">（GitHub Actions）・<a href="data/status.json" target="_blank" rel="noopener">這一次各來源的狀態</a></span>
+  資料每天自動更新，通常 2～4 次<span class="tech">（GitHub Actions）・<a href="data/status.json" target="_blank" rel="noopener">這一次各來源的狀態</a></span>
 </footer>
 <div class="toast" id="toast"></div>
 
@@ -359,8 +359,8 @@
     $("#todayN").textContent = `今日 +${n}`;
     if (state.scannedAt) {
       const t = Date.parse(state.scannedAt);
-      const stale = Date.now() - t > 6 * 3600e3;
-      $("#when").innerHTML = `🕘 上次更新：${tpDate(t) === today ? "今天" : md.format(t)} ${hm.format(t)}（${ago(t)}）${stale ? " ⚠ 超過 6 小時沒更新" : ""}`;
+      const stale = Date.now() - t > 24 * 3600e3;   // GitHub 會跳過排程：量 49 天，間隔中位 8 小時、128 次有 98 次超過 6 小時，門檻太短等於天天亮
+      $("#when").innerHTML = `🕘 上次更新：${tpDate(t) === today ? "今天" : md.format(t)} ${hm.format(t)}（${ago(t)}）${stale ? " ⚠ 超過一天沒更新" : ""}`;
     }
     if (state.index) $("#dbsize").textContent = `資料庫 ${state.index.total.toLocaleString()} 則・${state.index.since?.replace("-", "/")} 起`;
   }
@@ -471,7 +471,7 @@
   function renderKw() {
     $("#kwN").textContent = state.serverKw.length + state.localKw.length;
     $("#kwChips").innerHTML =
-      state.serverKw.map((k) => `<span class="chip fixed" title="每 2 小時自動掃">${esc(k)}</span>`).join("") +
+      state.serverKw.map((k) => `<span class="chip fixed" title="每次更新都會掃">${esc(k)}</span>`).join("") +
       state.localKw.map((k) => `<span class="chip">${esc(k)}<button data-kwdel="${esc(k)}" aria-label="移除 ${esc(k)}">×</button></span>`).join("");
   }
   function renderAll() { renderTop(); renderCats(); renderList(); renderKw(); renderBrief(); }
